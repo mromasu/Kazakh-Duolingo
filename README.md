@@ -20,8 +20,7 @@ Progress lives in the browser (`localStorage`). Settings can copy and restore a 
 
 ## Publish to GitHub Pages
 
-1. Settings > Pages > Source: **GitHub Actions**. For a private repository this needs a paid GitHub plan.
-2. Actions > **Publish to Pages** > Run workflow.
+Pages serves the root of `main`. The root `index.html` is the finished app, made from `app/` and `src/`. After changing anything, run `npm run site`, then commit and push.
 
 ## Where things are
 

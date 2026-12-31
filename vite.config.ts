@@ -1,10 +1,12 @@
 import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
 import { viteSingleFile } from 'vite-plugin-singlefile'
-// `npm run build` makes dist/ for any static host, GitHub Pages included (all paths are relative).
-// `npm run build:single` makes one self-contained HTML file.
+// The page source is app/index.html. The index.html in the repository root is the finished app
+// that GitHub Pages serves: never edit it by hand, run `npm run site` instead.
 export default defineConfig(({ mode }) => ({
+  root: process.env.VITEST ? '.' : 'app',
+  publicDir: process.env.VITEST ? 'public' : '../public',
   base: './',
   plugins: [react(), ...(mode === 'single' ? [viteSingleFile()] : [])],
-  build: { outDir: mode === 'single' ? 'dist-single' : 'dist', chunkSizeWarningLimit: 1500 },
+  build: { outDir: mode === 'single' ? '../dist-single' : '../dist', emptyOutDir: true, chunkSizeWarningLimit: 1500 },
 }))
