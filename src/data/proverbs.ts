@@ -1,0 +1,16 @@
+export const PROVERBS: { kk: string; en: string; note: string }[] = [
+  { kk: 'Отан отбасынан басталады.', en: 'The homeland begins with the family.', note: 'Used when people talk about raising children and belonging.' },
+  { kk: 'Білекті бірді жығады, білімді мыңды жығады.', en: 'The strong beat one, the learned beat a thousand.', note: 'Білек is the forearm, so it is strength against knowledge.' },
+  { kk: 'Көп сөз — күміс, аз сөз — алтын.', en: 'Many words are silver, few words are gold.', note: 'Say less, mean more.' },
+  { kk: 'Еңбек етсең ерінбей, тояды қарның тіленбей.', en: 'Work without laziness and you will eat without begging.', note: 'A line by the poet Abai that became a proverb.' },
+  { kk: 'Жақсы сөз — жарым ырыс.', en: 'A good word is half of good fortune.', note: 'Kind words count as a gift.' },
+  { kk: 'Дос жылатып айтады, дұшпан күлдіріп айтады.', en: 'A friend tells you the truth and makes you cry, an enemy makes you laugh.', note: 'Жылату and күлдіру are both "make someone do it" verbs.' },
+  { kk: 'Бірлік болмай, тірлік болмас.', en: 'Without unity there is no life.', note: 'Often heard at family gatherings.' },
+  { kk: 'Кітап — білім бұлағы.', en: 'A book is a spring of knowledge.', note: 'Бұлақ is a natural spring.' },
+  { kk: 'Су ішкен құдығыңа түкірме.', en: "Don't spit in the well you drink from.", note: 'Be grateful to those who helped you.' },
+  { kk: 'Асықпаған арбамен қоянға жетер.', en: 'The unhurried catch a hare with a cart.', note: 'Patience beats speed. A good one for language learners.' },
+  { kk: 'Тама-тама көл болар.', en: 'Drop by drop, a lake forms.', note: 'Small daily effort adds up.' },
+  { kk: 'Өнерлі өрге жүзер.', en: 'A skilled person swims upstream.', note: 'Skill carries you against the current.' },
+  { kk: 'Көрші ақысы — Тәңір ақысы.', en: "A neighbour's due is God's due.", note: 'Neighbours are to be respected.' },
+  { kk: 'Сабыр түбі — сары алтын.', en: 'At the bottom of patience lies yellow gold.', note: 'Patience pays off.' },
+]

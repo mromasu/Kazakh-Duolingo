@@ -1,0 +1,211 @@
+# n step title | lines: Kazakh [right/wrong/wrong] = English | ? choice A = English >> what happens next = English || choice B …
+1 A1.2 Ауылда · In the village
+Қайырлы таң! Мен [Арманмын/Арманбыз/Арманның]. = Good morning! I am Arman.
+Мен [студентпін/студентмін/студентсіз]. = I am a student.
+Бұл — Ақбұлақ [ауылы/ауылым/ауылың]. = This is Akbulak village.
+Бұл — менің [атам/атаң/атасы]. = This is my grandfather.
+Ата: «Домбыра жоқ!» = Grandfather: "The dombra is gone!"
+? Қайда? = Where? >> Ата: «Білмеймін, балам». = Grandfather: "I don't know, my child." || Қашан? = When? >> Ата: «Түнде, балам». = Grandfather: "In the night, my child."
+2 A1.3 Бос бөлме · The empty room
+Бөлме үлкен [емес/жоқ/емеспін]. = The room is not big.
+Терезе ашық [па/ба/ме]? — Иә, ашық. = Is the window open? — Yes, it is open.
+Үстелде хат [бар/емес/болмайды]. = There is a letter on the table.
+Бұл хат [кімнен/кімді/кімде]? = Who is this letter from?
+Хатта бір сөз бар: «Кешіріңіз». = There is one word in the letter: "Sorry".
+? Хатты аламын. = I take the letter. >> Хат енді сенің қалтаңда. = The letter is now in your pocket. || Атама беремін. = I give it to Grandfather. >> Ата хатты қарады, бірақ үндемеді. = Grandfather looked at the letter but said nothing.
+3 A1.4 Кіші көрші · The little neighbour
+Бұл бала кім? Бұл — [Серік/Серікпін/Серіксің]. = Who is this child? This is Serik.
+Серік — біздің [көршіміз/көршім/көршің]. = Serik is our neighbour.
+Ол [кішкентай/кішкентайсың/кішкентаймын], бірақ ақылды. = He is small, but clever.
+Серік: «Мен бір адамды [көрдім/көрді/көрдің]». = Serik: "I saw a person."
+Серік: «Ол өте ұзын!» = Serik: "He is very tall!"
+? Ол кім? = Who is he? >> Серік: «Білмеймін. Түн еді». = Serik: "I don't know. It was night." || Ол қайда? = Where is he? >> Серік: «Ол жолға кетті». = Serik: "He went to the road."
+4 A1.6 Дүкенде · In the shop
+Сәуле апа [дүкенде/дүкенге/дүкеннен] отыр. = Aunt Saule is sitting in the shop.
+[Менде/Мені/Менің] екі сұрақ бар. = I have two questions.
+Дүкенде нан [бар/емес/жоқпын], сүт жоқ. = There is bread in the shop, there is no milk.
+Сәуле апа: «Кеше бір [қонақ/қонақтар/қонаққа] келді». = Aunt Saule: "A guest came yesterday."
+«Оның қолында үлкен сөмке бар еді!» = "He had a big bag in his hand!"
+? Сөмке қандай еді? = What was the bag like? >> «Қара әрі ұзын», — дейді апа. = "Black and long," says the aunt. || Қонақ қайда? = Where is the guest? >> «Қонақүйде шығар», — дейді апа. = "Probably at the hotel," says the aunt.
+5 A1.8 Жолда · On the road
+Мен [қонақүйге/қонақүйде/қонақүйден] барамын. = I am going to the hotel.
+Ерлан: «Машинаға [отырыңыз/отырамын/отырды]!» = Yerlan: "Get in the car!"
+Тура жүреміз, содан кейін [солға/солда/солдан] бұрыламыз. = We go straight, then turn left.
+Ерлан бәрін [біледі/білемін/білесің]. = Yerlan knows everything.
+Кенет Ерлан тоқтады: «Қара! Жолда не жатыр?» = Suddenly Yerlan stopped: "Look! What is lying on the road?"
+? Машинадан шығамын. = I get out of the car. >> Жолда бір қалам жатыр. = A pen is lying on the road. || Ерланнан сұраймын. = I ask Yerlan. >> Ерлан: «Бұл — қалам!» = Yerlan: "It's a pen!"
+6 A1.11 Алтын қалам · The golden pen
+Бұл қалам [алтыннан/алтында/алтынға] жасалған. = This pen is made of gold.
+Қаламда бір [сөз/сөздер/сөзі] бар: «Айгүл». = There is one word on the pen: "Aigul".
+Айгүл — [мектептің/мектепті/мектепке] мұғалімі. = Aigul is the school's teacher.
+Біз мектепке [машинамен/машинаға/машинаны] барамыз. = We go to the school by car.
+Мектепте жарық бар. Бірақ қазір түн! = There is a light in the school. But it is night now!
+? Кіремін. = I go in. >> Есік ашық екен. = The door turns out to be open. || Терезеден қараймын. = I look through the window. >> Терезеде біреудің көлеңкесі тұр. = Someone's shadow is at the window.
+7 A1.12 Мұғалім · The teacher
+Айгүл бір [хатты/хатқа/хаттан] оқып отыр. = Aigul is reading a letter.
+«Бұл сіздің [қаламыңыз/қаламың/қаламым] ба?» — деймін. = "Is this your pen?" I say.
+Айгүл [қаламды/қаламға/қаламда] алды. = Aigul took the pen.
+«Рақмет! Мен оны кеше [жоғалттым/жоғалтты/жоғалттың]». = "Thank you! I lost it yesterday."
+«Бірақ мен домбыраны алған жоқпын!» = "But I didn't take the dombra!"
+? Мен сізге сенемін. = I believe you. >> Айгүл күлді: «Рақмет саған». = Aigul smiled: "Thank you." || Мен сенбеймін. = I don't believe you. >> Айгүл ренжіді, бірақ хатты көрсетті. = Aigul was hurt, but she showed the letter.
+8 A1.14 Екінші хат · The second letter
+Айгүл маған [хатты/хатқа/хатта] берді. = Aigul gave me the letter.
+Мен хатты оқып [тұрмын/тұр/тұрсың]. = I am reading the letter.
+«Домбыра [тауда/тауға/таудан]. Уақыт аз». = "The dombra is in the mountains. There is little time."
+Далада ит [үріп/үреді/үрген] тұр. = A dog is barking outside.
+Біреу есіктің артында тұр! = Someone is standing behind the door!
+? Есікті ашамын. = I open the door. >> Есіктің артында — Серік! = Behind the door is Serik! || Күтемін. = I wait. >> Есік ашылды. Бұл — Серік! = The door opened. It is Serik!
+9 A1.15 Серіктің құпиясы · Serik's secret
+Серік көп [жүгірді/жүгірдім/жүгірдің]. = Serik ran a lot.
+«Мен бәрін [естідім/естіді/естідік]!» = "I heard everything!"
+«Ата түнде тауға [барды/бардым/барасың]». = "Grandfather went to the mountains at night."
+Біз үйге [келдік/келді/келдің], бірақ ата жоқ. = We came home, but Grandfather is not there.
+Оның атының ізі қарда көрініп тұр. = His horse's tracks can be seen in the snow.
+? Қазір барайық! = Let's go now! >> Сендер түнде жолға шықтыңдар. = You set off in the night. || Таңды күтейік. = Let's wait for morning. >> Сендер таңертең ерте тұрдыңдар. = You got up early in the morning.
+10 A1.16 Таудағы үй · The house in the mountains
+Тауда кішкентай [үй/үйге/үйді] бар. = There is a small house in the mountains.
+Ата [үйінде/үйіңде/үйімде] отыр екен. = Grandfather was sitting in his house.
+Оның [қолында/қолымда/қолыңда] ескі сурет бар. = He has an old picture in his hand.
+«Бұл менің [досым/досың/досы] — Қасым», — деді ата. = "This is my friend, Kasym," said Grandfather.
+«Ол домбыраны алды. Бұл — оның домбырасы». = "He took the dombra. It is his dombra."
+? Неге айтпадыңыз? = Why didn't you tell us? >> Ата: «Ұялдым, балам». = Grandfather: "I was ashamed, my child." || Қасым қайда? = Where is Kasym? >> Ата: «Елу жыл көрмедім». = Grandfather: "I haven't seen him for fifty years."
+11 A2.1 Ескі сурет · The old picture
+Біз отқа жақын [отырып/отырдық/отыру], шай іштік. = We sat near the fire and drank tea.
+Ата суретті [алып/алу/алса], маған көрсетті. = Grandfather took the picture and showed it to me.
+Суретте екі жас [жігіт/жігіттер/жігіті] тұр. = Two young men are standing in the picture.
+Олар домбыра [ұстап/ұстау/ұстаса] тұр. = They are holding a dombra.
+Суреттің артында бір мекенжай бар! = There is an address on the back of the picture!
+? Мекенжайды жазып аламын. = I write down the address. >> Мекенжай: Түркістан, Көпір көшесі. = The address: Turkistan, Bridge Street. || Суретті сұраймын. = I ask for the picture. >> Ата суретті саған берді. = Grandfather gave you the picture.
+12 A2.2 Вокзалда · At the station
+Вокзал көпірдің [артында/артын/арты] екен. = The station turned out to be behind the bridge.
+Пойыздың [ішінде/іші/ішін] адам көп. = There are many people inside the train.
+Менің орным терезенің [жанында/жаны/жанын]. = My seat is next to the window.
+Орындықтың [астында/асты/астын] біреудің сөмкесі жатыр. = Someone's bag is lying under the seat.
+Сөмке қара әрі ұзын... = The bag is black and long...
+? Сөмкені ашамын. = I open the bag. >> Сөмкеде тек киім бар екен. = There were only clothes in the bag. || Иесін күтемін. = I wait for its owner. >> Иесі келді: ол — жас қыз. = Its owner came: a young woman.
+13 A2.3 Жолаушы · The passenger
+«Бұл сөмке [сіздікі/сізді/сізге] ме?» = "Is this bag yours?"
+«Иә, [менікі/мені/мендік]. Менің атым Дина». = "Yes, it's mine. My name is Dina."
+Мен [оған/ол/оны] суретті көрсеттім. = I showed her the picture.
+Дина [маған/мені/мен] қарап қалды. = Dina stared at me.
+«Мынау — менің атам ғой!» = "But this is my grandfather!"
+? Сенің атаң — Қасым ба? = Is your grandfather Kasym? >> Дина: «Иә! Сен қайдан білесің?» = Dina: "Yes! How do you know?" || Менің атам да осында. = My grandfather is here too. >> Дина: «Демек, олар дос болған». = Dina: "So they were friends."
+14 A2.4 Екі ата · Two grandfathers
+Қасым менің атамнан екі жас [үлкенірек/үлкендер/үлкенірақ]. = Kasym is two years older than my grandfather.
+Ол ауылдағы [ең/көп/бәрі] жақсы домбырашы еді. = He was the best dombra player in the village.
+Қазір ол [күшсіз/күшсыз/күштісіз] әрі ауру. = Now he is weak and ill.
+Аурухана [үйден/үйде/үйді] алысырақ. = The hospital is farther than the house.
+Динаның телефоны шырылдады. Ол ағарып кетті. = Dina's phone rang. She went pale.
+? Не болды? = What happened? >> Дина: «Атам ауруханада жоқ!» = Dina: "Grandfather isn't in the hospital!" || Отыр, су іш. = Sit down, drink some water. >> Дина: «Атам ауруханадан кетіпті!» = Dina: "Grandfather has left the hospital!"
+15 A2.5 Ауруханада · At the hospital
+«Бөлмеге [кіруге/кіру/кіріп] бола ма?» = "May we go into the room?"
+«Жоқ, [болмайды/болмаймын/болса]. Науқас жоқ». = "No, you may not. The patient isn't here."
+Дәрігер қағаз [толтыруды/толтыруға/толтырса] сұрады. = The doctor asked us to fill in a paper.
+Мейірбике ақырын [сөйлей/сөйлеу/сөйлесе] бастады. = The nurse began to speak quietly.
+«Ол домбырасын алып, базарға кетті». = "He took his dombra and went to the market."
+? Базарға жүгіреміз. = We run to the market. >> Базар әлі ашық екен. = The market was still open. || Такси шақырамыз. = We call a taxi. >> Такси бес минутта келді. = The taxi came in five minutes.
+16 A2.6 Базар · The market
+Менің су [ішкім/ішкің/ішкісі] келеді, бірақ уақыт жоқ. = I want to drink water, but there is no time.
+Динаның атасын [тапқысы/тапқым/тапқың] келеді. = Dina wants to find her grandfather.
+Сатушының [айтқысы/айтқым/айтқың] келмейді. = The seller doesn't want to say.
+Біздің шындықты [білгіміз/білгім/білгің] келеді. = We want to know the truth.
+Алыстан домбыра үні естілді! = The sound of a dombra was heard from afar!
+? Дауысқа қарай жүремін. = I walk towards the sound. >> Дауыс алаңнан шығып жатыр екен. = The sound was coming from the square. || Сатушыдан сұраймын. = I ask the seller. >> Сатушы алаңды көрсетті. = The seller pointed at the square.
+17 A2.8 Алаңда · On the square
+Мен алыстан жақсы көре [алмаймын/алмайды/алмайсың]. = I can't see well from afar.
+Қария әлі домбыра тарта [алады/аламын/аласың]. = The old man can still play the dombra.
+Ешкім оны тоқтата [алмады/алдым/алмадым]. = No one could stop him.
+Дина: «Ата! Үйге қайта [аласыз/алады/аламыз] ба?» = Dina: "Grandpa! Can you go back home?"
+Қария маған қарап, атамның атын айтты. = The old man looked at me and said my grandfather's name.
+? Мен оның немересімін. = I am his grandson. >> Қасым жылап жіберді. = Kasym burst into tears. || Ол сізді күтіп отыр. = He is waiting for you. >> Қасым: «Елу жыл күтті ме?» = Kasym: "He waited fifty years?"
+18 A2.9 Уәде · The promise
+«Егер ол мені [кешірсе/кешірді/кешіреді], барамын», — деді Қасым. = "If he forgives me, I'll go," said Kasym.
+Егер қар [жауса/жауды/жауады], жол жабылады. = If it snows, the road closes.
+Ертең ерте [шықсақ/шығамыз/шықтық], үлгереміз. = If we leave early tomorrow, we'll make it.
+Шаршасаңыз, [демалыңыз/демалсаңыз/демалдыңыз]. = If you get tired, rest.
+Түнде қар жауа бастады... = In the night it began to snow...
+? Қазір шығайық! = Let's leave now! >> Сендер түнде жолға шықтыңдар. = You set off in the night. || Таңертең шығайық. = Let's leave in the morning. >> Таңертең жол ақ қарда жатты. = In the morning the road lay under white snow.
+19 A2.13 Қарлы жол · The snowy road
+Мен мұндай боранды ешқашан [көрмегенмін/көргенмін/көремін]. = I have never seen such a snowstorm.
+Қасым бұл жолмен көп [жүрген/жүрсе/жүру]. = Kasym has travelled this road many times.
+Көпір [жабылған/жабады/жабу] екен. = The bridge turned out to be closed.
+Біз үш сағат [күттік/күтті/күттің]. = We waited for three hours.
+Кенет алыстан жарық көрінді. = Suddenly a light appeared far away.
+? Қол бұлғаймын. = I wave my hand. >> Бұл — Ерланның машинасы! = It is Yerlan's car! || Айқайлаймын. = I shout. >> «Мен келе жатырмын!» — деді Ерлан. = "I'm coming!" said Yerlan.
+20 A2.14 Кездесу · The meeting
+Екі дос бала кезінде бірге [ойнайтын/ойнайды/ойнау]. = The two friends used to play together as children.
+Олар бір жұлдызға [қарайтын/қарау/қараса]. = They used to look at one star.
+Домбыра [жөнделген/жөндегім/жөндейді] екен. = The dombra had been repaired.
+Ата есіктің алдында [тұрды/тұрдым/тұрдың]. = Grandfather stood in front of the door.
+Екеуі ұзақ үндемеді. = The two of them were silent for a long time.
+? Мен шай құямын. = I pour tea. >> Шай суығанша олар сөйлеспеді. = They didn't speak until the tea got cold. || Мен домбыраны беремін. = I hand over the dombra. >> Ата домбыраны қолына алды. = Grandfather took the dombra in his hands.
+21 B1.1 Кешірім · Forgiveness
+Қасым кешірім сұрау [үшін/туралы/арқылы] келді. = Kasym came to ask for forgiveness.
+Ол домбыраны алды, [өйткені/сондықтан/бірақ] оны жөндегісі келді. = He took the dombra because he wanted to repair it.
+Ата ренжіді, [сондықтан/өйткені/үшін] үндемеді. = Grandfather was upset, so he was silent.
+Олар ескі бір ән [туралы/үшін/арқылы] сөйлесті. = They talked about an old song.
+«Ол әннің соңы жоқ», — деді ата. = "That song has no ending," said Grandfather.
+? Неге соңы жоқ? = Why has it no ending? >> Қасым: «Оның авторы хат қалдырған». = Kasym: "Its author left a letter." || Әнді айтып беріңізші. = Please sing the song. >> Екі қария ән салды, бірақ ортасында тоқтады. = The two old men sang, but stopped in the middle.
+22 B1.2 Әннің иесі · The owner of the song
+Бұл әнді [жазған/жазды/жазып] адам — Ақын Жамал. = The person who wrote this song is the poet Zhamal.
+Ол [тұрған/тұрды/тұрып] үй әлі бар. = The house where she lived still exists.
+Кітапханада [сақталған/сақтады/сақтап] хаттар көп. = There are many letters kept in the library.
+Айгүл [тапқан/тапты/тауып] хат ең ескісі екен. = The letter Aigul found was the oldest one.
+Бірақ хаттың жартысы жоқ! = But half of the letter is missing!
+? Жамалдың үйіне барамыз. = We go to Zhamal's house. >> Үйдің есігінде ескі құлып тұр. = There is an old lock on the door. || Кітапханада іздейміз. = We search the library. >> Кітаптың ішінен кілт түсті. = A key fell out of a book.
+23 B1.3 Ескі құлып · The old lock
+Мен бұл кілттің не [ашатынын/ашады/ашыпты] білмедім. = I didn't know what this key opens.
+Дина есіктің ашық [екенін/екен/еді] көрді. = Dina saw that the door was open.
+Біз үйде біреудің [бар/барды/барып] екенін сездік. = We felt that there was someone in the house.
+Олар бір-біріне [қарады/қарадым/қарадың]. = They looked at each other.
+Ішінен әйел дауысы шықты. = A woman's voice came from inside.
+? Сәлем береміз. = We greet her. >> Есікті қарт әйел ашты. = An old woman opened the door. || Үндемей тұрамыз. = We stand silently. >> «Кіріңдер, күтіп отырмын», — деді дауыс. = "Come in, I've been waiting," said the voice.
+24 B1.4 Жамалдың қызы · Zhamal's daughter
+Ол: «Мен Жамалдың қызымын», — [деді/деп/дедім]. = She said, "I am Zhamal's daughter."
+Анам бір күні біреу келеді [деп/деді/дейді] айтатын. = My mother used to say that someone would come one day.
+Бұл ән «Елу жыл» деп [аталады/атайды/аталамын]. = This song is called "Fifty Years".
+Біз оны жоғалды деп [ойладық/ойлады/ойладың]. = We thought it was lost.
+«Соңын айтамын, бірақ бір шартым бар». = "I'll tell you the ending, but I have one condition."
+? Қандай шарт? = What condition? >> «Әнді айтыста орындаңдар!» = "Perform the song at the aitys!" || Біз келісеміз. = We agree. >> «Онда айтысқа дайындалыңдар!» = "Then get ready for the aitys!"
+25 B1.5 Дайындық · Getting ready
+Біз айтысқа [қатыспақпыз/қатыспақмыз/қатысмақпыз]. = We intend to take part in the aitys.
+Көп адам [келер/келір/келар]. = Many people will probably come.
+Ата қорқып отырған [шығар/шығармын/шығарсың]. = Grandfather is probably afraid.
+Мен оны жалғыз [қалдырмаспын/қалдырбаспын/қалдырмасың]. = I won't leave him alone.
+Таңертең домбыраның бір ішегі үзілді! = In the morning one string of the dombra broke!
+? Жаңа ішек іздейміз. = We look for a new string. >> Сәуле апа: «Менде бар!» = Aunt Saule: "I have one!" || Өзіміз жөндейміз. = We repair it ourselves. >> Қасым ішекті өзі тақты. = Kasym fitted the string himself.
+26 B1.8 Айтысқа дейін · Before the contest
+Айгүл балаларға әнді [үйретті/үйрендім/үйренді]. = Aigul taught the children the song.
+Сахна алаңда [құрылды/құрды/құрдым]. = The stage was built on the square.
+Серік бәрімізді [күлдірді/күлді/күлдім]. = Serik made us all laugh.
+Сәуле апа бізге бауырсақ [жегізді/жеді/жедім]. = Aunt Saule fed us baursak.
+Бірақ Қасым көрінбейді. = But Kasym is nowhere to be seen.
+? Оны іздейміз. = We look for him. >> Дина оны өзеннің жағасынан тапты. = Dina found him by the river. || Әнді бастаймыз. = We start the song. >> Ата сахнаға жалғыз шықты. = Grandfather went on stage alone.
+27 B1.9 Сыбыс · A rumour
+Қасым түнде ауырып [қалыпты/қалыпті/қалпты]. = Apparently Kasym fell ill in the night.
+Ол ешкімге [айтпапты/айтбапты/айтпапті]. = It seems he told no one.
+Дәрігер келіп [кетіпті/кетыпты/кетпті]. = Apparently a doctor came and left.
+Қазір ол жақсы [екен/екенмін/екенсің]. = It turns out he is well now.
+«Мен айтысқа барамын», — депті ол. = "I'm going to the aitys," he said, we hear.
+? Демалыңыз, ата. = Please rest, grandfather. >> Қасым: «Елу жыл демалдым!» = Kasym: "I've rested for fifty years!" || Бірге барайық. = Let's go together. >> Қасым орнынан тұрды. = Kasym got to his feet.
+28 B1.10 Айтыс · The contest
+Біз [келгенде/келген/келеді], алаң толы еді. = When we arrived, the square was full.
+Айтыс [басталмас/басталған/басталып] бұрын бәрі тынышталды. = Before the aitys began, everyone fell quiet.
+Ән [біткеннен/біткенге/біткенде] кейін халық орнынан тұрды. = After the song ended, the people stood up.
+Ата [күлгенде/күлген/күлу], мен де күлдім. = When Grandfather smiled, I smiled too.
+Бірақ қарсыластар да мықты екен... = But the rivals were strong too...
+? Соңғы шумақты айтамыз. = We sing the last verse. >> Елу жыл күткен шумақ айтылды. = The verse that waited fifty years was sung. || Дина бастасын. = Let Dina begin. >> Динаның дауысы алаңды толтырды. = Dina's voice filled the square.
+29 B1.12 Егер... · If...
+Егер хат болмаса, біз [кездеспес/кездесер/кездесті] едік. = If it weren't for the letter, we wouldn't have met.
+Ата сұраса, мен қала [берер/берір/берар] едім. = If Grandfather asked, I would stay on.
+Қасым ертерек келсе, бәрі басқаша [болар/болыр/болер] еді. = If Kasym had come earlier, everything would be different.
+Мен болсам, сол күні-ақ [кешірер/кешірар/кешірір] едім. = If it were me, I would forgive that very day.
+Ата маған домбыраны ұсынды. = Grandfather held out the dombra to me.
+? Мен аламын. = I take it. >> Домбыра енді сенікі. = The dombra is yours now. || Қасымға беріңіз. = Give it to Kasym. >> Қасым: «Жоқ, бұл — жастардікі». = Kasym: "No, this belongs to the young."
+30 B1.13 Жаңа ән · A new song
+Кетер уақыт келсе [де/ма/еді], кеткім келмейді. = Although it's time to leave, I don't want to go.
+Мен әрі ән, [әрі/бірақ/егер] тіл үйрендім. = I learned both a song and a language.
+Не ертең, [не/бірақ/өйткені] келесі жазда қайтып келемін. = I'll come back either tomorrow or next summer.
+Жол алыс болғанына [қарамастан/байланысты/сондықтан], ауыл жақын. = Although the road is long, the village is near.
+Поштадан жаңа хат келді: «Домбыра жоқ!» = A new letter came by post: "The dombra is gone!"
+? Тағы ма?! = Again?! >> Серік күліп тұр: «Қалжың!» = Serik is laughing: "Just joking!" || Жолға шығамыз! = We set off! >> Жаңа жол басталды. = A new road began.

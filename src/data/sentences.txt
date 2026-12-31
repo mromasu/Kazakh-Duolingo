@@ -1,0 +1,324 @@
+# One sentence per line: Kazakh = English
+# [right/wrong/~other]  first is right; ~ marks a form that is fine Kazakh but means something else here
+# words_joined_by_underscore stay together in Caravan
+## A1.0
+[Сәлем/Салем]! = Hi!
+Бұл [үй/уй]. = This is a house.
+Бұл [қала/кала]. = This is a city.
+Бұл [күн/кун]. = This is the sun.
+## A1.1
+Сәлеметсіз [бе/ба/ме]? = Hello! (polite)
+Сәлеметсің [бе/ба/ме]? = Hello! (to a friend)
+Әже, [қалайсыз/~қалайсың]? = Grandma, how are you?
+Досым, [қалайсың/~қалайсыз]? = My friend, how are you?
+Сау [болыңыз/~бол], мұғалім! = Goodbye, teacher!
+Рақмет, мен [жақсымын/жақсысың/жақсыпын]. = Thank you, I'm fine.
+## A1.2
+Мен [студентпін/студентмін/студентсің]. = I am a student.
+Мен [мұғаліммін/мұғалімпін/мұғалімсіз]. = I am a teacher.
+Сіз [дәрігерсіз/дәрігермін/дәрігерсің]. = You are a doctor. (polite)
+Сен [оқушысың/оқушымын/оқушысіз]. = You are a pupil. (to a friend)
+Біз [қазақпыз/қазақмыз/қазақсыз]. = We are Kazakh.
+Менің [атым/атың/аты] Арман. = My name is Arman.
+Ол [инженер/инженермін/инженерсің]. = He is an engineer.
+## A1.3
+Мен дәрігер [емеспін/емессің/жоқпын]. = I am not a doctor.
+Ол студент [емес/жоқ/емеспін]. = She is not a student.
+Сіз мұғалімсіз [бе/ба/пе]? = Are you a teacher?
+Бұл кітап [па/ба/пе]? = Is this a book?
+Жұмыс қиын [ба/бе/па]? = Is the work difficult?
+Сабақ оңай [ма/ме/ба]? = Is the lesson easy?
+Біз оқушы [емеспіз/емеспін/жоқпыз]. = We are not pupils.
+## A1.4
+[Бұл/~Анау] жаңа кітап. = This is a new book.
+[Анау/~Бұл] биік үй. = That over there is a tall house.
+Бұл өте [әдемі/~ескі] қала. = This is a very beautiful city.
+Бұл [қандай/~қайда] кітап? = What kind of book is this?
+Анау [кім/~не]? — Мұғалім. = Who is that? — A teacher.
+Бұл [не/~кім]? — Қалам. = What is this? — A pen.
+## A1.5
+Менде екі [кітап/кітаптар/кітабы] бар. = I have two books.
+Бұл — менің [достарым/достерім/досларым]. = These are my friends.
+Мен жиырма [жастамын/жасмын/жастапын]. = I am twenty years old.
+Сен [нешедесің/неше/нешеде]? = How old are you?
+[Балалар/Балатар/Балалер] мектепте. = The children are at school.
+Бес [алма/алмалар/алмасы] беріңізші. = Five apples, please.
+Сыныпта он [оқушы/оқушылар/оқушысы] бар. = There are ten pupils in the class.
+## A1.6
+Кітап [үстелде/үстелда/үстелте] жатыр. = The book is on the table.
+Мен [үйдемін/үйдеммін/үйдамын]. = I am at home.
+Менде кілт [бар/~жоқ]. = I have a key.
+Бөлмеде терезе [жоқ/емес/~бар]. = There is no window in the room.
+Дәрігер [ауруханада/ауруханаде/ауруханата]. = The doctor is in the hospital.
+Телефон [қайда/~қашан]? = Where is the phone?
+Оқушылар [мектепте/мектепде/мектепта]. = The pupils are at school.
+## A1.7
+Бұл — менің [үйім/үйі/үйің]. = This is my house.
+Сенің [кітабың/кітапың/кітабым] қайда? = Where is your book?
+Оның [анасы/анаы/анам] дәрігер. = His mother is a doctor.
+Сіздің [атыңыз/атым/атысыз] кім? = What is your name? (polite)
+Біздің [мектебіміз/мектепіміз/мектебі] үлкен. = Our school is big.
+Менің [әкем/әкеім/әкең] мұғалім. = My father is a teacher.
+Арманның [әпкесі/әпкеі/әпкем] студент. = Arman's elder sister is a student.
+## A1.8
+Мен [дүкенге/дүкенке/дүкенға] барамын. = I go to the shop.
+Оқушы [мектепке/мектепге/мектепқа] барады. = The pupil goes to school.
+[Оңға/Оңқа/~Солға] бұрылыңыз. = Turn right.
+Тура [жүріңіз/жүрыңыз/жүремін]. = Go straight.
+Ол [ауылға/ауылге/ауылқа] барады. = She goes to the village.
+Кітапты [ашыңыз/ашіңіз/ашамын]. = Open the book.
+Осында [отырыңыз/отырыңіз/отырамын]. = Sit here.
+## A1.9
+Мен күн_сайын шай [ішемін/ішамын/ішеді]. = I drink tea every day.
+Ол қазақша [сөйлейді/сөйлейдімін/сөйлемін]. = He speaks Kazakh.
+Біз Алматыда [тұрамыз/тұрамын/тұреміз]. = We live in Almaty.
+Мен кофе [ішпеймін/ішбеймін/ішмеймін]. = I don't drink coffee.
+Сіз қазақша [түсінесіз/түсінеді/түсінемін] бе? = Do you understand Kazakh?
+Ол ет [жемейді/жебейді/жемеймін]. = She doesn't eat meat.
+Мен ертең жұмыс [істеймін/істейді/істеемін]. = I will work tomorrow.
+## A1.10
+Сабақ сағат [тоғызда/тоғызде/тоғызта] басталады. = The lesson starts at nine.
+Қазір сағат [үш/~бес]. = It is three o'clock now.
+Мен [дүйсенбіде/дүйсенбіда/дүйсенбіте] жұмыс істеймін. = I work on Monday.
+Біз [кешке/кешге/кешқа] үйде боламыз. = We will be at home in the evening.
+Сен [қашан/~қайда] келесің? = When will you come?
+[Бүгін/~Кеше] жұма. = Today is Friday.
+## A1.11
+Мен [Алматыдан/Алматыден/Алматытан] келдім. = I came from Almaty.
+Ол жұмысқа [автобуспен/автобусмен/автобусбен] барады. = He goes to work by bus.
+Мен [досыммен/досымпен/доспенім] сөйлесемін. = I talk with my friend.
+Біз [пойызбен/пойызмен/пойызпен] келдік. = We came by train.
+Балалар [мектептен/мектепден/мектептан] келеді. = The children come from school.
+Ол [дүкеннен/дүкенден/дүкентен] шықты. = She came out of the shop.
+Мен [машинамен/машинабен/машинапен] барамын. = I will go by car.
+## A1.12
+Мен [нанды/нанны/нанты] сатып_алдым. = I bought the bread.
+Ол [кітапты/кітапды/кітапны] оқиды. = He reads the book.
+Мен сені жақсы [көремін/көрамын/көреді]. = I love you.
+Біз [шайды/шайны/шайты] ішеміз. = We drink the tea.
+Ол [есікті/есікді/есікні] ашты. = She opened the door.
+Мен [алманы/алмады/алматы] жеймін. = I eat the apple.
+Анам [балықты/балықды/балықны] пісіреді. = My mother cooks the fish.
+## A1.13
+[Маған/Менге/Мені] су керек. = I need water.
+Маған екі алма [беріңізші/беріңізше/беремін]. = Two apples for me, please.
+Бұл — [Арманның/Арманты/Армандың] кітабы. = This is Arman's book.
+Қызыл көйлек қанша [тұрады/тұрамын/тұрасың]? = How much is the red dress?
+[Саған/Сенге/Сені] не керек? = What do you need?
+Бұл — [мектептің/мектепнің/мектепдің] есігі. = This is the school's door.
+Бұл сөмке тым [қымбат/~арзан]. = This bag is too expensive.
+## A1.14
+Мен қазір кітап оқып [жатырмын/жатыр/жатырмыз]. = I am reading a book now.
+Балалар далада ойнап [жүр/жүрмін/жүрсің]. = The children are playing outside.
+Қазір жаңбыр жауып [тұр/тұрмын/тұрсың]. = It is raining now.
+Анам тамақ [пісіріп/пісіреп/пісірып] жатыр. = My mother is cooking.
+Сен не [істеп/істейп/істіп] отырсың? = What are you doing?
+Біз автобус күтіп [тұрмыз/тұр/тұрмын]. = We are waiting for the bus.
+## A1.15
+Мен кеше дүкенге [бардым/бартым/~барамын]. = I went to the shop yesterday.
+Біз кино [көрдік/көрдіміз/көртік]. = We watched a film.
+Ол хат [жазды/жазты/жаздым]. = He wrote a letter.
+Мен шай ішпедім, [бірақ/~және] су іштім. = I didn't drink tea, but I drank water.
+Сен кеше [келдің/келдім/келтің] бе? = Did you come yesterday?
+Мен нан [және/~бірақ] сүт алдым. = I bought bread and milk.
+Ол кеше [келмеді/келбеді/~келмейді]. = She didn't come yesterday.
+## A1.16
+Мен [үйіме/үйімге/үйімқа] барамын. = I am going to my home.
+Ол [бөлмесінде/бөлмесіде/бөлмесінда] отыр. = He is sitting in his room.
+Кілт [сөмкемде/сөмкедем/сөмкемта]. = The key is in my bag.
+Мен [досыма/досымға/досқам] хат жаздым. = I wrote a letter to my friend.
+Ол [кітабын/кітабыны/кітапын] ұмытты. = She forgot her book.
+Біз [ауылымызға/ауылымызқа/ауылғамыз] барамыз. = We are going to our village.
+Ол [анасына/анасыға/анасығана] көмектеседі. = He helps his mother.
+## A2.1
+Мен дүкенге [барып/баріп/барп], нан алдым. = I went to the shop and bought bread.
+Ол үйге [келіп/келып/келп], тамақ жеді. = She came home and ate.
+Біз шай [ішіп/ішып/ішп], сөйлестік. = We drank tea and talked.
+Мен ерте [тұрып/тұріп/тұрп], жуындым. = I got up early and washed.
+Ол кітапты [оқып/оқіп/оқуып], ұйықтады. = He read the book and fell asleep.
+Көпірден [өтіп/өтып/өтп], оңға бұрылыңыз. = Cross the bridge and turn right.
+## A2.2
+Кітап үстелдің [үстінде/үстіде/үстінда] жатыр. = The book is lying on top of the table.
+Мысық орындықтың [астында/астыда/астынде] отыр. = The cat is sitting under the chair.
+Банк мектептің [жанында/жаныда/жанынде]. = The bank is next to the school.
+Кілт сөмкенің [ішінде/ішіде/ішінда]. = The key is inside the bag.
+Машина үйдің [алдында/алдыда/алдынде] тұр. = The car is in front of the house.
+Саябақ пен мешіттің [арасында/арасыда/арасынде] көше бар. = There is a street between the park and the mosque.
+Ит есіктің [артында/артыда/артынде] жатыр. = The dog is lying behind the door.
+## A2.3
+Бұл сөмке [менікі/мендікі/менінікі]. = This bag is mine.
+Мен [оны/олды/онды] білемін. = I know him.
+Бұл [кімдікі/кімнікі/кімтікі]? — Әжемдікі. = Whose is this? — My grandma's.
+Ол [бізбен/бізмен/бізпен] барады. = She will go with us.
+Мен [сізге/сізқа/сіге] көмектесемін. = I will help you.
+Бұл машина [олардікі/олартікі/олардыкі]. = This car is theirs.
+Мен [сенен/сеннен/сенден] сұрадым. = I asked you.
+## A2.4
+Арман Серіктен [ұзынырақ/ұзынірек/ұзынырек]. = Arman is taller than Serik.
+Бұл көйлек [арзанырақ/арзанірек/арзанрек]. = This dress is cheaper.
+Ол — [ең/~өте] ақылды оқушы. = She is the smartest pupil.
+Мен [қантсыз/қантсіз/қантсыс] шай ішемін. = I drink tea without sugar.
+Маған [сүтті/сүтлі/сүтді] кофе беріңізші. = A coffee with milk, please.
+Пойыз [автобустан/автобуста/автобустың] жылдам. = The train is faster than the bus.
+Бүгін кешегіден [суығырақ/суығырек/суығірақ]. = Today is colder than yesterday.
+## A2.5
+Мұнда тоқтауға [болмайды/болмаймын/болмайсың]. = You may not stop here.
+[Кіруге/Кіруқа/Кіруде] бола ма? = May I come in?
+Мұнда темекі [шегуге/шекуге/шегуде] болмайды. = Smoking is not allowed here.
+Терезені [ашуға/ашуге/ашуда] бола ма? = May I open the window?
+Осында [отыруға/отыруге/отыруда] болады. = You may sit here.
+Мен қазақша [үйренуді/үйренуны/үйренуда] бастадым. = I started learning Kazakh.
+## A2.6
+Менің шай [ішкім/ішгім/ішкімін] келеді. = I want to drink tea.
+Менің киноға [барғым/барқым/барғымын] келеді. = I want to go to the cinema.
+Оның [ұйықтағысы/ұйықтағы/ұйықтағым] келеді. = He wants to sleep.
+Сенің не [жегің/жекің/жегім] келеді? = What do you want to eat?
+Менің жұмыс [істегім/істекім/істеймін] келмейді. = I don't want to work.
+Біздің [демалғымыз/демалқымыз/демалғыбыз] келеді. = We want to rest.
+## A2.7
+Маған жұмыс істеу [керек/~мүмкін]. = I have to work.
+Менің дәрігерге [баруым/барым/баруын] керек. = I need to go to the doctor.
+Сенің ерте [тұруың/тұруым/тұрың] керек. = You need to get up early.
+Оның емтихан [тапсыруы/тапсыруың/тапсыры] керек. = She needs to take an exam.
+Біздің билет сатып [алуымыз/алымыз/алуыбыз] керек. = We need to buy a ticket.
+Маған дәрі ішу [қажет/~мүмкін]. = I need to take medicine.
+## A2.8
+Мен қазақша сөйлей [аламын/алады/аласың]. = I can speak Kazakh.
+Ол жүзе [алмайды/албайды/алмаймын]. = He can't swim.
+Сіз маған [көмектесе/көмектесіп/көмектеса] аласыз ба? = Can you help me?
+Мен бүгін [келе/келіп/кела] алмаймын. = I can't come today.
+Біз ертең [бара/барып/баре] аламыз. = We can go tomorrow.
+Сен домбыра [тарта/тартып/тарте] аласың ба? = Can you play the dombra?
+## A2.9
+Жаңбыр [жауса/жаусе/жауғаса], үйде боламыз. = If it rains, we will stay home.
+Уақытым [болса/болсе/болғаса], барамын. = If I have time, I will go.
+Арзан [болса/болсе/болыса], сатып аламын. = If it is cheap, I will buy it.
+Сен [келсең/келсаң/келсесің], қуанамын. = If you come, I will be glad.
+Дәрі [ішсеңіз/ішсаңыз/ішсесіз], жазыласыз. = If you take medicine, you will recover.
+Мен шаршасам, [демаламын/демалсам/демалады]. = If I get tired, I rest.
+## A2.10
+Кешке киноға [барайық/барейік/барайік]! = Let's go to the cinema tonight!
+Бірге шай [ішейік/ішайық/ішйік]! = Let's drink tea together!
+Далада [ойнайық/ойнаейік/ойнайік]! = Let's play outside!
+Саябақта [серуендейік/серуендайық/серуендеейік]! = Let's take a walk in the park!
+Мен сізге [көмектесейін/көмектесайын/көмектесеймін]. = Let me help you.
+Қазақша [сөйлесейік/сөйлесайық/сөйлесйік]! = Let's talk in Kazakh!
+## A2.11
+Маған бұл ән [ұнайды/ұнаймын/ұнайсың]. = I like this song.
+Үйде [ешкім/~біреу] жоқ. = There is nobody at home.
+Мен [ешқашан/~әрқашан] темекі шекпеймін. = I never smoke.
+Мен [ештеңе/~бәрін] көрмедім. = I saw nothing.
+[Оған/Олға/Оны] футбол ұнайды. = She likes football.
+Маған қыс [ұнамайды/ұнабайды/ұнамаймын]. = I don't like winter.
+## A2.12
+Кеше ауа_райы жақсы [еді/~емес]. = The weather was good yesterday.
+Мен студент [едім/еді/едің]. = I was a student.
+Менің туған_күнім — [бесінші/бесыншы/бесші] мамыр. = My birthday is the fifth of May.
+Ол [үшінші/үшыншы/үшші] қабатта тұрады. = He lives on the third floor.
+Менің итім бар [еді/едім/едің]. = I used to have a dog.
+Бүгін он [сегізінші/сегізыншы/сегізші] қаңтар. = Today is the eighteenth of January.
+## A2.13
+Мен Астанада [болғанмын/болғамын/болғанпын]. = I have been to Astana.
+Ол бұл кітапты [оқыған/оқған/оқығен]. = She has read this book.
+Сіз қымыз ішкенсіз [бе/ба/пе]? = Have you ever drunk kumis?
+Мен түйе [көрмегенмін/көрбегенмін/көрмегемін]. = I haven't seen a camel.
+Олар әлі [келмеген/келбеген/келмеқан]. = They haven't come yet.
+Мен домбыра тартып [көрдім/көрді/көрмін]. = I have tried playing the dombra.
+## A2.14
+Мен бұрын ауылда [тұратынмын/тұрытынмын/тұратынпын]. = I used to live in a village.
+Ол бала_кезінде футбол [ойнайтын/ойнаатын/ойнайтін]. = He used to play football as a child.
+Біз жазда көлге [баратынбыз/баратынпыз/баретінбіз]. = We used to go to the lake in summer.
+Есік [ашылды/ашылді/ашды]. = The door was opened.
+Бұл үй былтыр [салынды/салылды/салынді]. = This house was built last year.
+Хат қазақша [жазылған/жазынған/жазылқан]. = The letter is written in Kazakh.
+## B1.1
+Мен қазақша үйрену [үшін/~туралы] келдім. = I came to learn Kazakh.
+Жаңбыр жауды, [сондықтан/~өйткені] үйде қалдық. = It rained, so we stayed home.
+Мен барған_жоқпын, [өйткені/~сондықтан] ауырдым. = I didn't go because I was ill.
+Ол дәрігер [болу/болған/болып] үшін оқып жүр. = She is studying to become a doctor.
+Біз тарих [туралы/~үшін] сөйлестік. = We talked about history.
+Ол интернет [арқылы/~туралы] жұмыс істейді. = He works through the internet.
+## B1.2
+Кеше [келген/келді/келіп] қонақ — менің ағам. = The guest who came yesterday is my brother.
+Мен [оқыған/оқыдым/оқып] кітап қызық болды. = The book I read was interesting.
+Далада ойнап [жүрген/жүрді/жүріп] балаларды көрдің бе? = Did you see the children playing outside?
+Ертең [келетін/келеді/келемін] қонақтар Астанадан. = The guests coming tomorrow are from Astana.
+Мұнда [тұратын/тұрады/тұрып] адамдар мейірімді. = The people who live here are kind.
+Анам [пісірген/пісірді/пісіріп] нан дәмді. = The bread my mother baked is tasty.
+## B1.3
+Мен оның [келгенін/келгені/келдіні] білемін. = I know that he came.
+Сенің қазақша [сөйлейтініңді/сөйлейсіңді/сөйлейтіңді] естідім. = I heard that you speak Kazakh.
+Олар бір-бірін [құрметтейді/құрметтеймін/құрметтейсің]. = They respect each other.
+Мен оның қайда [тұратынын/тұрадыны/тұратының] білмеймін. = I don't know where she lives.
+Біз бір-бірімізге [көмектесеміз/көмектеседі/көмектесемін]. = We help each other.
+Сенің ренжігеніңді [түсінемін/түсінеді/түсінесің]. = I understand that you are upset.
+## B1.4
+Ол ертең келемін [деді/дедім/деп]. = He said he would come tomorrow.
+Мен бұл дұрыс [деп/деді/дейді] ойлаймын. = I think that this is right.
+Анам үйге кел [деп/деді/дейді] айтты. = My mother told me to come home.
+Бұл қалай [аталады/аталасың/аталамын]? = What is this called?
+Дәрігер демалу керек [деді/деп/дедім]. = The doctor said I should rest.
+Ол мені келеді [деп/деді/дейтін] күтті. = She waited, thinking I would come.
+## B1.5
+Мен жұмысымды ауыстырмақ [болдым/~емеспін/болды]. = I decided to change jobs.
+Ертең жаңбыр [жауар/жауер/жауыр]. = It will probably rain tomorrow.
+Ол үйде [шығар/шығарсың/шығармын]. = He is probably at home.
+Біз жазда саяхатқа [шықпақпыз/шықмақпыз/шықпақмыз]. = We intend to travel in summer.
+Ол мені ұмытқан [шығар/шығармын/шығарсың]. = She has probably forgotten me.
+Мен бұл туралы ешкімге [айтпаспын/айтбаспын/айтпасмын]. = I probably won't tell anyone about this.
+## B1.6
+Мен кілтті үйде ұмытып [кеттім/кетті/кеттің]. = I went and forgot the key at home.
+Ол есепті шығарып [берді/бердім/беріп]. = He solved the sum for me.
+Мен бәрін жазып [алдым/алды/алып]. = I wrote everything down for myself.
+Сен айта [бер/беріп/береді]! = Go on talking!
+Кітапты оқып [шықтым/шықты/шығып]. = I read the whole book.
+Сәл күте [тұрыңыз/тұрыңіз/тұрамын]. = Please wait a moment.
+## B1.7
+Мен [өзім/өзі/өзің] пісірдім. = I cooked it myself.
+Ол [өзіне/өзіға/өзінге] сенеді. = She believes in herself.
+Әр адам [өз/өзі/өзім] тілін сүйеді. = Everyone loves their own language.
+Біз таңертең [жуынамыз/жуынамын/жуынады]. = We wash ourselves in the morning.
+Сен [өзіңді/өзіңні/өзіңты] мақтама. = Don't praise yourself.
+Ол тез [киінді/киіндім/киінты]. = He got dressed quickly.
+## B1.8
+Мұғалім бізге мәтін [оқытты/оқыттық/оқылды]. = The teacher made us read a text.
+Мен шашымды [алдырдым/алдырды/алынды]. = I had my hair cut.
+Бұл мәселе [шешілді/шешінді/шешілдім]. = This problem was solved.
+Ол бізді қатты [күлдірді/күлдік/күлінді]. = She made us laugh a lot.
+Ет екі сағат [қайнатылады/қайнатамын/қайнатынады]. = The meat is boiled for two hours.
+Анам баланы [ұйықтатты/ұйықталды/ұйықтаттым]. = My mother put the child to sleep.
+## B1.9
+Ол кеше [келіпті/келыпты/келпті]. = Apparently he came yesterday.
+Арман үйленіпті [дейді/деймін/десің]. = They say Arman got married.
+Түнде қар [жауыпты/жауіпті/жаупты]. = It seems it snowed in the night.
+Сен дәрігер [екенсің/екенмін/екенсыз]. = So you turn out to be a doctor!
+Бұл қала өте үлкен [екен/екенмін/екенсің]. = This city turns out to be very big.
+Ол жұмысын [ауыстырыпты/ауыстыріпті/ауыстырпты]. = Apparently she changed her job.
+## B1.10
+Мен үйге [келгенде/келгенда/келгенте], ол ұйықтап жатты. = When I came home, he was sleeping.
+Сабақ біткеннен [кейін/~бұрын], киноға барамыз. = After the lesson ends, we'll go to the cinema.
+Ұйықтамас [бұрын/~кейін] кітап оқимын. = Before sleeping I read a book.
+Жаз [келгенде/келгенда/келгенте], теңізге барамыз. = When summer comes, we go to the sea.
+Тамақ жемес [бұрын/~кейін] қолыңды жу. = Wash your hands before eating.
+Ол кеткеннен [кейін/~бұрын] мен жұмыс істедім. = After she left, I worked.
+## B1.11
+Мешітке [жеткенше/жетгенше/жетқанша] тура жүріңіз. = Go straight until you reach the mosque.
+Мен келгенше [күте/күтеп/күта] тұр. = Wait until I come.
+Мұнда [келгелі/келгалы/келкелі] екі жыл болды. = It has been two years since I came here.
+Ол күлген [сайын/~бұрын] мен де күлемін. = Every time he laughs, I laugh too.
+Кешке [дейін/~бері] жұмыс істедік. = We worked until the evening.
+Бала кезімнен [бері/~дейін] ән айтамын. = I have been singing since childhood.
+## B1.12
+Уақытым болса, [барар/барыр/барер] едім. = If I had time, I would go.
+Сенің орныңда болсам, [айтар/айтыр/айтер] едім. = If I were you, I would say so.
+Арзан болса, сатып алар [едім/еді/едің]. = If it were cheap, I would buy it.
+Білген болсам, [келер/келар/келір] едім. = If I had known, I would have come.
+Жаңбыр жаумаса, біз ойнар [едік/едім/еді]. = If it weren't raining, we would play.
+Ол сұраса, көмектесер [едім/еді/едің]. = If she asked, I would help.
+## B1.13
+Шаршасам [да/~егер], жұмысты бітірдім. = Although I was tired, I finished the work.
+Қымбат болса [да/~ғана], сатып алдым. = Although it was expensive, I bought it.
+Ол әрі ақылды, [әрі/~бірақ] еңбекқор. = He is both smart and hard-working.
+Не шай, [не/~бірақ] кофе ішемін. = I'll drink either tea or coffee.
+Қиын болғанына [қарамастан/~байланысты], ол бас_тартпады. = Despite the difficulty, she didn't give up.
+Мен домбыра да, гитара [да/де/~емес] тартамын. = I play both the dombra and the guitar.

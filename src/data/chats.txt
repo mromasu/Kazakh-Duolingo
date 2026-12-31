@@ -1,0 +1,131 @@
+# @step who|role   < their message = English   > task | best reply = English | weaker reply = why (…)
+@A1.1 Әже|your grandmother
+< Сәлем, балам! = Hello, my child!
+> Greet her politely | Сәлеметсіз бе, әже! = Hello, grandma! | Сәлем! = Too casual for a grandmother | Сау болыңыз! = That means goodbye
+< Қалайсың? = How are you?
+> Say you are well and thank her | Жақсымын, рақмет! = I'm fine, thank you! | Қалайсыз? = She asked you first | Кешіріңіз. = That means sorry
+@A1.1 Дос|a close friend
+< Сәлем! Қалайсың? = Hi! How are you?
+> Answer and ask back, like a friend | Жақсымын, ал сен қалайсың? = I'm fine, and how are you? | Жақсымын, ал сіз қалайсыз? = Too formal for a close friend | Қайырлы түн! = That means good night
+< Жақсы. Көріскенше! = Good. See you!
+> Say goodbye to a friend | Сау бол! = Bye! | Қош келдіңіз! = That means welcome | Сау болыңыз! = Correct, but formal
+@A1.2 Айгүл|a new classmate
+< Сәлеметсіз бе! Сіздің атыңыз кім? = Hello! What is your name?
+> Say your name is Arman | Менің атым Арман. = My name is Arman. | Сенің атың Арман. = That says "your name is Arman" | Мен Арманмыз. = Mixed up I and we
+< Сіз студентсіз бе? = Are you a student?
+> Say yes, you are a student | Иә, мен студентпін. = Yes, I am a student. | Иә, мен студентсіз. = Wrong ending for "I" | Иә, сіз студентсіз. = That is about her
+@A1.3 Серік|a neighbour
+< Сіз дәрігерсіз бе? = Are you a doctor?
+> Say no, you are a teacher | Жоқ, мен дәрігер емеспін, мұғаліммін. = No, I'm not a doctor, I'm a teacher. | Жоқ, мен дәрігерсіз. = Wrong ending and no "not" | Иә, дәрігермін. = That says yes
+< Жұмыс қиын ба? = Is the work hard?
+> Say it is not hard | Жоқ, қиын емес. = No, it isn't hard. | Жоқ, қиын жоқ. = Use емес with adjectives | Иә, өте қиын. = That says very hard
+@A1.6 Әке|your father
+< Кілт қайда? = Where is the key?
+> Say it is on the table | Кілт үстелде. = The key is on the table. | Кілт үстел. = The place ending is missing | Кілт жоқ емес. = Not a clear answer
+< Сенде ақша бар ма? = Do you have money?
+> Say you don't | Менде ақша жоқ. = I don't have money. | Менде ақша емес. = Use жоқ for "don't have" | Мен ақша жоқ. = It should be менде
+@A1.8 Ерлан|a taxi driver
+< Қайда барасыз? = Where are you going?
+> Say you are going to the market | Мен базарға барамын. = I'm going to the market. | Мен базарда барамын. = -да is "at", not "to" | Мен базардан барамын. = -дан is "from"
+< Осы жер ме? = Is it this place?
+> Politely ask to stop here | Иә, осында тоқтаңыз. = Yes, stop here. | Иә, осында тоқта. = Too direct for a stranger | Тура жүріңіз. = That means go straight
+@A1.9 Айгүл|a classmate
+< Сен шай ішесің бе? = Do you drink tea?
+> Say you drink tea but not coffee | Иә, шай ішемін, бірақ кофе ішпеймін. = Yes, I drink tea, but I don't drink coffee. | Иә, шай ішесің. = That says "you drink" | Жоқ, шай ішпеймін. = That says no tea
+< Қайда тұрасың? = Where do you live?
+> Say you live in Almaty | Мен Алматыда тұрамын. = I live in Almaty. | Мен Алматыға тұрамын. = -ға means "to" | Мен Алматыдан тұрамын. = -дан means "from"
+@A1.10 Бастық|your boss
+< Жиналыс сағат нешеде? = What time is the meeting?
+> Say it is at ten | Жиналыс сағат онда. = The meeting is at ten. | Жиналыс он сағат. = That sounds like ten hours long | Сағат он. = That only tells the time now
+< Сіз ертең келесіз бе? = Will you come tomorrow?
+> Say yes, politely | Иә, ертең келемін. = Yes, I will come tomorrow. | Иә, кеше келдім. = That is about yesterday | Иә, келесіз. = That says "you will come"
+@A1.13 Сатушы|a shop assistant
+< Сәлеметсіз бе! Сізге не керек? = Hello! What do you need?
+> Say you need bread and milk | Маған нан мен сүт керек. = I need bread and milk. | Мен нан мен сүт керек. = It should be маған | Маған нан мен сүт бар. = бар means "there is"
+< Тағы не керек? = What else do you need?
+> Ask the price | Рақмет, қанша тұрады? = Thank you, how much is it? | Рақмет, сағат неше? = That asks the time | Рақмет, нешедесіз? = That asks someone's age
+@A1.14 Апа|your aunt
+< Не істеп жатырсың? = What are you doing?
+> Say you are reading a book now | Кітап оқып жатырмын. = I'm reading a book. | Кітап оқыдым. = That is finished | Кітап оқып жатыр. = That is about someone else
+< Далада жаңбыр жауып тұр ма? = Is it raining outside?
+> Say yes, it is raining | Иә, жаңбыр жауып тұр. = Yes, it is raining. | Иә, жаңбыр жауды. = That says it rained | Иә, қар жауып тұр. = That is snow
+@A1.15 Дос|a close friend
+< Кеше не істедің? = What did you do yesterday?
+> Say you went to the market and bought fruit | Базарға бардым және жеміс алдым. = I went to the market and bought fruit. | Базарға барамын. = That is present or future | Базарда бардым. = It should be базарға
+< Маған алма алдың ба? = Did you buy me apples?
+> Say sorry, you didn't | Кешір, алмадым. = Sorry, I didn't. | Кешір, алмаймын. = That says "I won't" | Иә, жемедім. = That says "I didn't eat"
+@A2.1 Әже|your grandmother
+< Таңертең не істедің, балам? = What did you do this morning, my child?
+> Say you got up early and washed the dishes | Ерте тұрып, ыдыс жудым. = I got up early and washed the dishes. | Ерте тұрдым ыдыс жуып. = The verb order is mixed up | Ерте тұрып, ыдыс жуады. = The last verb is about someone else
+< Жарайсың! Шай ішесің бе? = Well done! Will you have tea?
+> Accept politely | Иә, рақмет, әже, ішемін. = Yes, thank you, grandma, I will. | Жоқ, ішпе. = That tells her not to drink | Маған шай бер. = Too direct for a grandmother
+@A2.5 Күзетші|a museum guard
+< Сізге көмек керек пе? = Do you need help?
+> Ask if you may take a photo | Мұнда суретке түсіруге бола ма? = May I take photos here? | Мұнда сурет болады. = That is a statement about a picture | Мен сурет керек. = It should be маған
+< Жоқ, болмайды. = No, it is not allowed.
+> Apologise and say you understand | Кешіріңіз, түсіндім. = Sorry, I understand. | Кешір, түсіндің бе? = Too casual, and it asks him | Неге болмайды! = That sounds rude
+@A2.6 Дос|a close friend
+< Кешке киноға барайық па? = Shall we go to the cinema tonight?
+> Say you want to, but you have to work | Барғым келеді, бірақ жұмыс істеуім керек. = I want to go, but I have to work. | Барамын, бірақ жұмыс. = Not a full sentence | Барғың келеді. = That says "you want to go"
+< Ал ертең ше? = And tomorrow?
+> Say you can tomorrow | Ертең бара аламын. = I can go tomorrow. | Ертең бара алмаймын. = That says you can't | Ертең барып аламын. = "Can" needs бара, not барып
+@A2.8 Айгүл|a classmate
+< Маған көмектесе аласың ба? = Can you help me?
+> Say of course, and ask what she needs | Әрине, не керек? = Of course, what do you need? | Жоқ, алмаймын. = That refuses | Әрине, көмектестің. = That says "you helped"
+< Мына сөзді түсінбеймін. = I don't understand this word.
+> Offer: let me explain | Мен түсіндірейін. = Let me explain. | Мен түсінейін. = That is "let me understand" | Сен түсіндір. = That tells her to explain
+@A2.9 Ерлан|a friend with a car
+< Ертең тауға барасың ба? = Are you going to the mountains tomorrow?
+> Say you'll go if the weather is good | Ауа райы жақсы болса, барамын. = If the weather is good, I'll go. | Ауа райы жақсы болды, бардым. = That is about the past | Ауа райы жақсы болса, барса. = The second verb needs a normal ending
+< Жаңбыр жауса ше? = And if it rains?
+> Say you'll stay home | Жаңбыр жауса, үйде боламын. = If it rains, I'll be at home. | Жаңбыр жауса, үйге болды. = Wrong place ending and tense | Жаңбыр жауады, үйде. = "If" is missing
+@A2.11 Апа|your aunt
+< Саған біздің ауыл ұнай ма? = Do you like our village?
+> Say you like it very much | Иә, маған өте ұнайды. = Yes, I like it very much. | Иә, мен өте ұнаймын. = That says "I am liked" | Иә, саған ұнайды. = That says "you like it"
+< Мұнда кімді білесің? = Who do you know here?
+> Say you know nobody yet | Әзірше ешкімді білмеймін. = I don't know anybody yet. | Әзірше ешкімді білемін. = ешкім needs a negative verb | Әзірше ешқашан білмеймін. = That is "never"
+@A2.13 Жолаушы|a traveller
+< Сіз Түркістанда болғансыз ба? = Have you been to Turkistan?
+> Say you haven't been yet | Жоқ, әлі болмағанмын. = No, I haven't been yet. | Жоқ, болмаймын. = That says "I won't be" | Иә, болғанмын. = That says yes
+< Міндетті түрде барыңыз! = You must go!
+> Say thanks, you want to go in summer | Рақмет, жазда барғым келеді. = Thanks, I want to go in summer. | Рақмет, жазда бардым. = That says you went | Рақмет, қыста барғым келеді. = That is winter
+@A2.14 Ата|your grandfather
+< Мен бұрын жылқы бағатынмын. = I used to herd horses.
+> Ask if he lived in the village | Сіз ауылда тұратын ба едіңіз? = Did you use to live in the village? | Сен ауылда тұрасың ба? = Too casual, and it asks about now | Сіз ауылға тұрасыз ба? = Wrong place ending
+< Иә. Сен бала кезіңде не істейтінсің? = Yes. What did you use to do as a child?
+> Say you used to play football | Мен футбол ойнайтынмын. = I used to play football. | Мен футбол ойнаймын. = That is about now | Мен футбол ойнағым келеді. = That is what you want
+@B1.1 Бастық|your boss
+< Неге кешіктіңіз? = Why were you late?
+> Explain: because there was a traffic jam | Кешіріңіз, кешіктім, өйткені жолда кептеліс болды. = Sorry, I was late because there was a traffic jam. | Кептеліс болды, өйткені кешіктім. = That reverses the cause | Кептеліс болады. = That says there will be one
+< Жобаны қашан бітіресіз? = When will you finish the project?
+> Say you are working to finish today | Бүгін бітіру үшін жұмыс істеп жатырмын. = I'm working to finish it today. | Бүгін бітіру туралы жұмыс. = туралы means "about" | Бүгін бітірдім бе? = That asks yourself
+@B1.3 Айгүл|a colleague
+< Ол ертең келе ме? = Is he coming tomorrow?
+> Say you don't know if he is coming | Оның келетінін білмеймін. = I don't know that he is coming. | Оның келеді білмеймін. = The clause ending is missing | Ол келмейді. = That says he isn't
+< Ол саған ештеңе айтпады ма? = Didn't he tell you anything?
+> Say he said he was busy | Ол бос емеспін деді. = He said he wasn't free. | Ол бос емеспін. = деді is missing | Мен бос емеспін деді. = Unclear who is busy
+@B1.4 Журналист|a reporter
+< Ауылдағы өмір туралы не ойлайсыз? = What do you think about life in the village?
+> Say you think it is calm and healthy | Менің ойымша, ол тыныш әрі пайдалы. = In my opinion, it is calm and good for you. | Мен ол тыныш ойлаймын. = деп is missing | Ауыл бар. = Not an opinion
+< Ал қаладағы өмір ше? = And life in the city?
+> Say it's interesting, but expensive | Қызық, бірақ қымбат деп ойлаймын. = I think it's interesting but expensive. | Қызық, сондықтан қымбат ойлаймын. = Wrong connector, and деп is missing | Қала алыс. = That says it is far
+@B1.9 Көрші|a neighbour with news
+< Естідің бе? Арман үйленіпті! = Have you heard? Arman got married, they say!
+> React with surprise: really? I didn't know | Солай ма? Мен білмеппін! = Really? I had no idea! | Солай. Мен бардым. = That says you went | Мен білемін. = That says you know
+< Той жақсы болыпты. = I hear the party was good.
+> Say what a pity you didn't see it | Өкінішті, мен көрмедім. = A pity, I didn't see it. | Жақсы, мен көрдім. = That says you saw it | Өкінішті, ол көрмеді. = That is about him
+@B1.10 Дос|a close friend
+< Сені қашан күтейін? = When should I expect you?
+> Say you'll call after work ends | Жұмыс біткеннен кейін қоңырау шаламын. = I'll call after work ends. | Жұмыс біткенге кейін қоңырау шалдым. = Wrong ending and tense | Жұмыс бітпес бұрын ұйықтаймын. = That is before, and sleeping
+< Жарайды. Келгенше тамақ дайындаймын. = OK. I'll cook until you come.
+> Say thank you, and don't wait to eat | Рақмет, мені күтпей жей бер. = Thanks, go ahead and eat without waiting for me. | Рақмет, мені күт. = That says wait for me | Рақмет, жемейсің. = That says "you won't eat"
+@B1.12 Айгүл|a colleague
+< Көп ақшаң болса, не істер едің? = What would you do if you had a lot of money?
+> Say you would travel the world | Әлемді аралар едім. = I would travel around the world. | Әлемді араладым. = That says you did it | Әлемді аралар еді. = That is about someone else
+< Мен ауылда үй салар едім. = I would build a house in the village.
+> Say if you were her, you would do that too | Сенің орныңда болсам, мен де солай істер едім. = If I were you, I'd do the same. | Сенің орныңда боламын. = That says "I will be in your place" | Сен солай істедің. = That says "you did so"
+@B1.13 Ата|your grandfather
+< Қазақ тілін үйрену қиын ба? = Is it hard to learn Kazakh?
+> Say although it is hard, you like it | Қиын болса да, маған ұнайды. = Although it's hard, I like it. | Қиын болса, маған ұнайды. = Without да this means "if it's hard" | Қиын, сондықтан тастадым. = That says you gave up
+< Жарайсың! Тіл — халықтың жаны. = Well done! Language is the soul of a people.
+> Thank him and promise to keep learning | Рақмет, ата! Үйрене беремін. = Thank you, grandfather! I will keep learning. | Рақмет, ата! Үйреніп болдым. = That says you have finished | Рақмет, сен үйрен. = Too casual, and it tells him to study

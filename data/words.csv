@@ -1,0 +1,1050 @@
+﻿step,level,topic,kazakh,english,verb,check,needs_native_review
+A1.1,A1,Greetings and politeness,сәлем,hi (informal),,spelling and meaning matched a dictionary,no
+A1.1,A1,Greetings and politeness,сәлеметсіз бе?,hello (formal or plural),,not found in dictionary,yes
+A1.1,A1,Greetings and politeness,сәлеметсің бе?,"hello (informal, one person)",,not found in dictionary,yes
+A1.1,A1,Greetings and politeness,қайырлы таң,good morning,,spelling and meaning matched a dictionary,no
+A1.1,A1,Greetings and politeness,қайырлы күн,good day,,spelling and meaning matched a dictionary,no
+A1.1,A1,Greetings and politeness,қайырлы кеш,good evening,,words matched; phrase unconfirmed,yes
+A1.1,A1,Greetings and politeness,қайырлы түн,good night,,spelling and meaning matched a dictionary,no
+A1.1,A1,Greetings and politeness,қалайсыз?,how are you? (formal),,form seen in subtitles only; meaning unconfirmed,yes
+A1.1,A1,Greetings and politeness,қалайсың?,how are you? (informal),,form seen in subtitles only; meaning unconfirmed,yes
+A1.1,A1,Greetings and politeness,жақсымын,I am fine,,form seen in subtitles only; meaning unconfirmed,yes
+A1.1,A1,Greetings and politeness,рақмет,thank you (also spelled рахмет),,spelling matched; meaning unconfirmed,yes
+A1.1,A1,Greetings and politeness,көп рақмет,thank you very much,,words matched; phrase unconfirmed,yes
+A1.1,A1,Greetings and politeness,оқасы жоқ,"you're welcome, it's nothing",,words matched; phrase unconfirmed,yes
+A1.1,A1,Greetings and politeness,кешіріңіз,"excuse me, sorry (formal)",,form seen in subtitles only; meaning unconfirmed,yes
+A1.1,A1,Greetings and politeness,кешір,sorry (informal),,spelling matched; meaning unconfirmed,yes
+A1.1,A1,Greetings and politeness,өтінемін,please (literally: I request),,spelling matched; meaning unconfirmed,yes
+A1.1,A1,Greetings and politeness,иә,yes,,spelling and meaning matched a dictionary,no
+A1.1,A1,Greetings and politeness,жоқ,no; there is not,,spelling and meaning matched a dictionary,no
+A1.1,A1,Greetings and politeness,жарайды,"OK, all right",,spelling and meaning matched a dictionary,no
+A1.1,A1,Greetings and politeness,сау болыңыз,goodbye (formal),,words matched; phrase unconfirmed,yes
+A1.1,A1,Greetings and politeness,сау бол,goodbye (informal),,words matched; phrase unconfirmed,yes
+A1.1,A1,Greetings and politeness,көріскенше,see you,,not found in dictionary,yes
+A1.1,A1,Greetings and politeness,қош келдіңіз,welcome (formal),,spelling matched; meaning unconfirmed,yes
+A1.2,A1,Introducing yourself,мен,I,,spelling and meaning matched a dictionary,no
+A1.2,A1,Introducing yourself,сен,you (informal singular),,spelling and meaning matched a dictionary,no
+A1.2,A1,Introducing yourself,сіз,you (formal singular),,spelling and meaning matched a dictionary,no
+A1.2,A1,Introducing yourself,ол,"he, she, it; that",,spelling and meaning matched a dictionary,no
+A1.2,A1,Introducing yourself,біз,we,,spelling and meaning matched a dictionary,no
+A1.2,A1,Introducing yourself,сіздер,you (formal plural),,spelling and meaning matched a dictionary,no
+A1.2,A1,Introducing yourself,сендер,you (informal plural),,spelling and meaning matched a dictionary,no
+A1.2,A1,Introducing yourself,олар,they,,spelling and meaning matched a dictionary,no
+A1.2,A1,Introducing yourself,ат,name; horse,,spelling and meaning matched a dictionary,no
+A1.2,A1,Introducing yourself,есім,name (more formal),,spelling and meaning matched a dictionary,no
+A1.2,A1,Introducing yourself,кім,who,,spelling and meaning matched a dictionary,no
+A1.2,A1,Introducing yourself,не,what,,spelling and meaning matched a dictionary,no
+A1.2,A1,Introducing yourself,менің атым ...,my name is ...,,words matched; phrase unconfirmed,yes
+A1.2,A1,Introducing yourself,сіздің атыңыз кім?,what is your name? (formal),,not found in dictionary,yes
+A1.2,A1,Introducing yourself,танысқаныма қуаныштымын,pleased to meet you,,words matched; phrase unconfirmed,yes
+A1.2,A1,Introducing yourself,мен ... келдім,I came from ... (ablative),,words matched; phrase unconfirmed,yes
+A1.2,A1,Introducing yourself,қайдансыз?,where are you from? (formal),,not found in dictionary,yes
+A1.2,A1,Introducing yourself,қазақ,Kazakh (person),,spelling and meaning matched a dictionary,no
+A1.2,A1,Introducing yourself,орыс,Russian (person),,spelling and meaning matched a dictionary,no
+A1.2,A1,Introducing yourself,ағылшын,English (person),,spelling and meaning matched a dictionary,no
+A1.2,A1,Introducing yourself,тіл,language; tongue,,spelling and meaning matched a dictionary,no
+A1.2,A1,Introducing yourself,қазақша,in Kazakh,,spelling and meaning matched a dictionary,no
+A1.2,A1,Introducing yourself,ағылшынша,in English,,spelling matched; meaning unconfirmed,yes
+A1.2,A1,Introducing yourself,орысша,in Russian,,spelling and meaning matched a dictionary,no
+A1.2,A1,Introducing yourself,түсінемін,I understand,,form seen in subtitles only; meaning unconfirmed,yes
+A1.2,A1,Introducing yourself,түсінбеймін,I don't understand,,not found in dictionary,yes
+A1.2,A1,Introducing yourself,білмеймін,I don't know,,form seen in subtitles only; meaning unconfirmed,yes
+A1.2,A1,Introducing yourself,қайталаңызшы,please repeat (formal),,not found in dictionary,yes
+A1.3,A1,School and work basics,мұғалім,teacher,,spelling and meaning matched a dictionary,no
+A1.3,A1,School and work basics,оқушы,pupil,,spelling and meaning matched a dictionary,no
+A1.3,A1,School and work basics,студент,student,,spelling and meaning matched a dictionary,no
+A1.3,A1,School and work basics,сабақ,lesson,,spelling and meaning matched a dictionary,no
+A1.3,A1,School and work basics,кітап,book,,spelling and meaning matched a dictionary,no
+A1.3,A1,School and work basics,дәптер,notebook,,spelling and meaning matched a dictionary,no
+A1.3,A1,School and work basics,қалам,pen,,spelling and meaning matched a dictionary,no
+A1.3,A1,School and work basics,қарындаш,pencil,,spelling and meaning matched a dictionary,no
+A1.3,A1,School and work basics,сөз,word,,spelling and meaning matched a dictionary,no
+A1.3,A1,School and work basics,сұрақ,question,,spelling and meaning matched a dictionary,no
+A1.3,A1,School and work basics,жауап,answer,,spelling and meaning matched a dictionary,no
+A1.3,A1,School and work basics,сынып,class (school),,spelling and meaning matched a dictionary,no
+A1.3,A1,School and work basics,университет,university,,spelling and meaning matched a dictionary,no
+A1.3,A1,School and work basics,жұмыс,"work, job",,spelling and meaning matched a dictionary,no
+A1.3,A1,School and work basics,дәрігер,doctor,,spelling and meaning matched a dictionary,no
+A1.3,A1,School and work basics,инженер,engineer,,spelling and meaning matched a dictionary,no
+A1.3,A1,School and work basics,сатушы,"shop assistant, seller",,spelling matched; meaning unconfirmed,yes
+A1.3,A1,School and work basics,жүргізуші,driver,,spelling and meaning matched a dictionary,no
+A1.3,A1,School and work basics,мамандық,"profession, speciality",,spelling and meaning matched a dictionary,no
+A1.3,A1,School and work basics,компьютер,computer,,spelling and meaning matched a dictionary,no
+A1.4,A1,Describing,жақсы,good; well,,spelling and meaning matched a dictionary,no
+A1.4,A1,Describing,жаман,bad,,spelling and meaning matched a dictionary,no
+A1.4,A1,Describing,жаңа,new,,spelling and meaning matched a dictionary,no
+A1.4,A1,Describing,ескі,old (things),,spelling and meaning matched a dictionary,no
+A1.4,A1,Describing,жас,young; age,,spelling and meaning matched a dictionary,no
+A1.4,A1,Describing,кәрі,old (people),,spelling and meaning matched a dictionary,no
+A1.4,A1,Describing,кішкентай,"small, little",,spelling and meaning matched a dictionary,no
+A1.4,A1,Describing,әдемі,beautiful,,spelling and meaning matched a dictionary,no
+A1.4,A1,Describing,ұзын,long; tall,,spelling matched; meaning unconfirmed,yes
+A1.4,A1,Describing,қысқа,short,,spelling and meaning matched a dictionary,no
+A1.4,A1,Describing,биік,"high, tall",,spelling and meaning matched a dictionary,no
+A1.4,A1,Describing,қиын,difficult,,spelling and meaning matched a dictionary,no
+A1.4,A1,Describing,оңай,easy,,spelling and meaning matched a dictionary,no
+A1.4,A1,Describing,қызық,interesting,,spelling matched; meaning unconfirmed,yes
+A1.4,A1,Describing,тез,"quickly, fast",,spelling and meaning matched a dictionary,no
+A1.4,A1,Describing,баяу,"slowly, slow",,spelling matched; meaning unconfirmed,yes
+A1.4,A1,Describing,өте,very,,spelling and meaning matched a dictionary,no
+A1.4,A1,Describing,қандай,what kind of,,spelling matched; meaning unconfirmed,yes
+A1.4,A1,Describing,қалай,how,,spelling and meaning matched a dictionary,no
+A1.4,A1,Describing,неге,why,,spelling and meaning matched a dictionary,no
+A1.4,A1,Describing,қай,which,,spelling and meaning matched a dictionary,no
+A1.5,A1,Numbers and quantity,сан,number,,spelling and meaning matched a dictionary,no
+A1.5,A1,Numbers and quantity,нөл,zero,,spelling and meaning matched a dictionary,no
+A1.5,A1,Numbers and quantity,бір,one,,spelling and meaning matched a dictionary,no
+A1.5,A1,Numbers and quantity,екі,two,,spelling and meaning matched a dictionary,no
+A1.5,A1,Numbers and quantity,үш,three,,spelling and meaning matched a dictionary,no
+A1.5,A1,Numbers and quantity,төрт,four,,spelling and meaning matched a dictionary,no
+A1.5,A1,Numbers and quantity,бес,five,,spelling and meaning matched a dictionary,no
+A1.5,A1,Numbers and quantity,алты,six,,spelling and meaning matched a dictionary,no
+A1.5,A1,Numbers and quantity,жеті,seven,,spelling and meaning matched a dictionary,no
+A1.5,A1,Numbers and quantity,сегіз,eight,,spelling and meaning matched a dictionary,no
+A1.5,A1,Numbers and quantity,тоғыз,nine,,spelling and meaning matched a dictionary,no
+A1.5,A1,Numbers and quantity,он,ten,,spelling and meaning matched a dictionary,no
+A1.5,A1,Numbers and quantity,он бір,eleven,,spelling and meaning matched a dictionary,no
+A1.5,A1,Numbers and quantity,жиырма,twenty,,spelling and meaning matched a dictionary,no
+A1.5,A1,Numbers and quantity,отыз,thirty,,spelling and meaning matched a dictionary,no
+A1.5,A1,Numbers and quantity,қырық,forty,,spelling and meaning matched a dictionary,no
+A1.5,A1,Numbers and quantity,елу,fifty,,spelling and meaning matched a dictionary,no
+A1.5,A1,Numbers and quantity,алпыс,sixty,,spelling and meaning matched a dictionary,no
+A1.5,A1,Numbers and quantity,жетпіс,seventy,,spelling and meaning matched a dictionary,no
+A1.5,A1,Numbers and quantity,сексен,eighty,,spelling and meaning matched a dictionary,no
+A1.5,A1,Numbers and quantity,тоқсан,ninety,,spelling and meaning matched a dictionary,no
+A1.5,A1,Numbers and quantity,жүз,hundred; face,,spelling and meaning matched a dictionary,no
+A1.5,A1,Numbers and quantity,мың,thousand,,spelling and meaning matched a dictionary,no
+A1.5,A1,Numbers and quantity,қанша,how much,,spelling and meaning matched a dictionary,no
+A1.5,A1,Numbers and quantity,неше,how many,,spelling matched; meaning unconfirmed,yes
+A1.5,A1,Numbers and quantity,көп,"many, much",,spelling and meaning matched a dictionary,no
+A1.5,A1,Numbers and quantity,аз,"few, little",,spelling and meaning matched a dictionary,no
+A1.5,A1,Numbers and quantity,жарты,half,,spelling and meaning matched a dictionary,no
+A1.5,A1,Numbers and quantity,бірінші,first,,spelling and meaning matched a dictionary,no
+A1.5,A1,Numbers and quantity,екінші,second,,spelling matched; meaning unconfirmed,yes
+A1.6,A1,Home and objects,үй,"house, home",,spelling and meaning matched a dictionary,no
+A1.6,A1,Home and objects,пәтер,"flat, apartment",,spelling and meaning matched a dictionary,no
+A1.6,A1,Home and objects,бөлме,room,,spelling and meaning matched a dictionary,no
+A1.6,A1,Home and objects,ас үй,kitchen,,words matched; phrase unconfirmed,yes
+A1.6,A1,Home and objects,есік,door,,spelling and meaning matched a dictionary,no
+A1.6,A1,Home and objects,терезе,window,,spelling and meaning matched a dictionary,no
+A1.6,A1,Home and objects,үстел,table,,spelling and meaning matched a dictionary,no
+A1.6,A1,Home and objects,орындық,chair,,spelling and meaning matched a dictionary,no
+A1.6,A1,Home and objects,төсек,bed,,spelling and meaning matched a dictionary,no
+A1.6,A1,Home and objects,шкаф,"wardrobe, cupboard",,spelling and meaning matched a dictionary,no
+A1.6,A1,Home and objects,кілт,key,,spelling and meaning matched a dictionary,no
+A1.6,A1,Home and objects,шам,"lamp, light",,spelling and meaning matched a dictionary,no
+A1.6,A1,Home and objects,сурет,picture,,spelling and meaning matched a dictionary,no
+A1.6,A1,Home and objects,телефон,telephone,,spelling and meaning matched a dictionary,no
+A1.6,A1,Home and objects,теледидар,television,,spelling matched; meaning unconfirmed,yes
+A1.6,A1,Home and objects,зат,thing,,spelling and meaning matched a dictionary,no
+A1.6,A1,Home and objects,бұл,this,,spelling and meaning matched a dictionary,no
+A1.6,A1,Home and objects,мынау,this one (here),,spelling and meaning matched a dictionary,no
+A1.6,A1,Home and objects,анау,that one (over there),,spelling and meaning matched a dictionary,no
+A1.6,A1,Home and objects,бар,there is; have,,spelling matched; meaning unconfirmed,yes
+A1.6,A1,Home and objects,менің ... бар,I have ...,,words matched; phrase unconfirmed,yes
+A1.6,A1,Home and objects,менің ... жоқ,I don't have ...,,words matched; phrase unconfirmed,yes
+A1.6,A1,Home and objects,кілем,carpet,,spelling and meaning matched a dictionary,no
+A1.6,A1,Home and objects,айна,mirror,,spelling and meaning matched a dictionary,no
+A1.7,A1,People and family,адам,person,,spelling and meaning matched a dictionary,no
+A1.7,A1,People and family,кісі,person (respectful),,spelling and meaning matched a dictionary,no
+A1.7,A1,People and family,ер,man; male,,spelling and meaning matched a dictionary,no
+A1.7,A1,People and family,әйел,woman; wife,,spelling and meaning matched a dictionary,no
+A1.7,A1,People and family,бала,child,,spelling and meaning matched a dictionary,no
+A1.7,A1,People and family,ұл,son; boy,,spelling and meaning matched a dictionary,no
+A1.7,A1,People and family,қыз,girl; daughter,,spelling and meaning matched a dictionary,no
+A1.7,A1,People and family,отбасы,family,,spelling and meaning matched a dictionary,no
+A1.7,A1,People and family,ата,grandfather,,spelling and meaning matched a dictionary,no
+A1.7,A1,People and family,әже,grandmother,,spelling and meaning matched a dictionary,no
+A1.7,A1,People and family,әке,father,,spelling and meaning matched a dictionary,no
+A1.7,A1,People and family,ана,mother,,spelling and meaning matched a dictionary,no
+A1.7,A1,People and family,ата-ана,parents,,spelling matched; meaning unconfirmed,yes
+A1.7,A1,People and family,аға,elder brother; polite address to an older man,,spelling and meaning matched a dictionary,no
+A1.7,A1,People and family,іні,younger brother,,spelling and meaning matched a dictionary,no
+A1.7,A1,People and family,әпке,elder sister,,spelling and meaning matched a dictionary,no
+A1.7,A1,People and family,қарындас,younger sister (of a male),,spelling and meaning matched a dictionary,no
+A1.7,A1,People and family,сіңлі,younger sister (of a female),,spelling and meaning matched a dictionary,no
+A1.7,A1,People and family,күйеу,husband,,spelling and meaning matched a dictionary,no
+A1.7,A1,People and family,дос,friend,,spelling and meaning matched a dictionary,no
+A1.7,A1,People and family,көрші,neighbour,,spelling and meaning matched a dictionary,no
+A1.7,A1,People and family,үлкен,big; older,,spelling and meaning matched a dictionary,no
+A1.7,A1,People and family,кіші,small; younger,,spelling matched; meaning unconfirmed,yes
+A1.8,A1,City and directions,қала,city,,spelling and meaning matched a dictionary,no
+A1.8,A1,City and directions,ауыл,village,,spelling and meaning matched a dictionary,no
+A1.8,A1,City and directions,көше,street,,spelling and meaning matched a dictionary,no
+A1.8,A1,City and directions,дүкен,shop,,spelling and meaning matched a dictionary,no
+A1.8,A1,City and directions,базар,market,,spelling matched; meaning unconfirmed,yes
+A1.8,A1,City and directions,мектеп,school,,spelling and meaning matched a dictionary,no
+A1.8,A1,City and directions,аурухана,hospital,,spelling and meaning matched a dictionary,no
+A1.8,A1,City and directions,дәріхана,pharmacy,,spelling and meaning matched a dictionary,no
+A1.8,A1,City and directions,кітапхана,library,,spelling and meaning matched a dictionary,no
+A1.8,A1,City and directions,мейрамхана,restaurant,,spelling and meaning matched a dictionary,no
+A1.8,A1,City and directions,дәмхана,café (everyday: кафе),,spelling matched; meaning unconfirmed,yes
+A1.8,A1,City and directions,қонақүй,hotel,,spelling and meaning matched a dictionary,no
+A1.8,A1,City and directions,саябақ,park,,spelling and meaning matched a dictionary,no
+A1.8,A1,City and directions,банк,bank,,spelling and meaning matched a dictionary,no
+A1.8,A1,City and directions,әжетхана,toilet,,spelling matched; meaning unconfirmed,yes
+A1.8,A1,City and directions,қайда,where,,spelling and meaning matched a dictionary,no
+A1.8,A1,City and directions,осында,here,,spelling matched; meaning unconfirmed,yes
+A1.8,A1,City and directions,сонда,there,,spelling matched; meaning unconfirmed,yes
+A1.8,A1,City and directions,оң,right,,spelling matched; meaning unconfirmed,yes
+A1.8,A1,City and directions,сол,left; that,,spelling and meaning matched a dictionary,no
+A1.8,A1,City and directions,тура,straight,,spelling matched; meaning unconfirmed,yes
+A1.8,A1,City and directions,жақын,near,,spelling and meaning matched a dictionary,no
+A1.8,A1,City and directions,алыс,far,,spelling and meaning matched a dictionary,no
+A1.8,A1,City and directions,дәретхана қайда?,where is the toilet?,,words matched; phrase unconfirmed,yes
+A1.9,A1,Everyday verbs,болу,"to be, become",verb,spelling and meaning matched a dictionary,no
+A1.9,A1,Everyday verbs,келу,to come,verb,spelling and meaning matched a dictionary,no
+A1.9,A1,Everyday verbs,бару,to go,verb,spelling and meaning matched a dictionary,no
+A1.9,A1,Everyday verbs,кету,to leave,verb,spelling and meaning matched a dictionary,no
+A1.9,A1,Everyday verbs,тұру,to stand; to live; to get up,verb,spelling and meaning matched a dictionary,no
+A1.9,A1,Everyday verbs,отыру,to sit,verb,spelling and meaning matched a dictionary,no
+A1.9,A1,Everyday verbs,жату,to lie,verb,spelling and meaning matched a dictionary,no
+A1.9,A1,Everyday verbs,жүру,"to walk, move",verb,spelling matched; meaning unconfirmed,yes
+A1.9,A1,Everyday verbs,ішу,to drink,verb,spelling and meaning matched a dictionary,no
+A1.9,A1,Everyday verbs,жеу,to eat,verb,spelling and meaning matched a dictionary,no
+A1.9,A1,Everyday verbs,ұйықтау,to sleep,verb,spelling and meaning matched a dictionary,no
+A1.9,A1,Everyday verbs,көру,to see,verb,spelling and meaning matched a dictionary,no
+A1.9,A1,Everyday verbs,қарау,to look,verb,spelling and meaning matched a dictionary,no
+A1.9,A1,Everyday verbs,тыңдау,to listen,verb,spelling and meaning matched a dictionary,no
+A1.9,A1,Everyday verbs,есту,to hear,verb,spelling and meaning matched a dictionary,no
+A1.9,A1,Everyday verbs,сөйлеу,to speak,verb,spelling and meaning matched a dictionary,no
+A1.9,A1,Everyday verbs,айту,"to say, tell",verb,spelling and meaning matched a dictionary,no
+A1.9,A1,Everyday verbs,сұрау,to ask,verb,spelling and meaning matched a dictionary,no
+A1.9,A1,Everyday verbs,оқу,to read; to study,verb,spelling and meaning matched a dictionary,no
+A1.9,A1,Everyday verbs,жазу,to write,verb,spelling and meaning matched a dictionary,no
+A1.9,A1,Everyday verbs,білу,to know,verb,spelling and meaning matched a dictionary,no
+A1.9,A1,Everyday verbs,түсіну,to understand,verb,spelling and meaning matched a dictionary,no
+A1.9,A1,Everyday verbs,істеу,to do,verb,spelling and meaning matched a dictionary,no
+A1.9,A1,Everyday verbs,жасау,"to make, do",verb,spelling and meaning matched a dictionary,no
+A1.9,A1,Everyday verbs,алу,to take,verb,spelling and meaning matched a dictionary,no
+A1.9,A1,Everyday verbs,беру,to give,verb,spelling and meaning matched a dictionary,no
+A1.9,A1,Everyday verbs,ашу,to open,verb,spelling and meaning matched a dictionary,no
+A1.9,A1,Everyday verbs,жабу,to close,verb,spelling and meaning matched a dictionary,no
+A1.9,A1,Everyday verbs,жақсы көру,"to like, love",verb,spelling and meaning matched a dictionary,no
+A1.9,A1,Everyday verbs,сатып алу,to buy,verb,spelling and meaning matched a dictionary,no
+A1.10,A1,"Time, days and calendar",уақыт,time,,spelling and meaning matched a dictionary,no
+A1.10,A1,"Time, days and calendar",сағат,hour; clock,,spelling and meaning matched a dictionary,no
+A1.10,A1,"Time, days and calendar",минут,minute,,spelling and meaning matched a dictionary,no
+A1.10,A1,"Time, days and calendar",сағат неше?,what time is it?,,words matched; phrase unconfirmed,yes
+A1.10,A1,"Time, days and calendar",қазір,now,,spelling and meaning matched a dictionary,no
+A1.10,A1,"Time, days and calendar",бүгін,today,,spelling and meaning matched a dictionary,no
+A1.10,A1,"Time, days and calendar",ертең,tomorrow,,spelling and meaning matched a dictionary,no
+A1.10,A1,"Time, days and calendar",кеше,yesterday,,spelling and meaning matched a dictionary,no
+A1.10,A1,"Time, days and calendar",күн,day; sun,,spelling and meaning matched a dictionary,no
+A1.10,A1,"Time, days and calendar",таң,"morning, dawn",,spelling and meaning matched a dictionary,no
+A1.10,A1,"Time, days and calendar",кеш,evening; late,,spelling and meaning matched a dictionary,no
+A1.10,A1,"Time, days and calendar",түн,night,,spelling and meaning matched a dictionary,no
+A1.10,A1,"Time, days and calendar",апта,week,,spelling and meaning matched a dictionary,no
+A1.10,A1,"Time, days and calendar",ай,month; moon,,spelling and meaning matched a dictionary,no
+A1.10,A1,"Time, days and calendar",жыл,year,,spelling and meaning matched a dictionary,no
+A1.10,A1,"Time, days and calendar",дүйсенбі,Monday,,spelling and meaning matched a dictionary,no
+A1.10,A1,"Time, days and calendar",сейсенбі,Tuesday,,spelling and meaning matched a dictionary,no
+A1.10,A1,"Time, days and calendar",сәрсенбі,Wednesday,,spelling and meaning matched a dictionary,no
+A1.10,A1,"Time, days and calendar",бейсенбі,Thursday,,spelling and meaning matched a dictionary,no
+A1.10,A1,"Time, days and calendar",жұма,Friday,,spelling and meaning matched a dictionary,no
+A1.10,A1,"Time, days and calendar",сенбі,Saturday,,spelling and meaning matched a dictionary,no
+A1.10,A1,"Time, days and calendar",жексенбі,Sunday,,spelling and meaning matched a dictionary,no
+A1.10,A1,"Time, days and calendar",қашан,when,,spelling and meaning matched a dictionary,no
+A1.10,A1,"Time, days and calendar",туған күн,birthday,,words matched; phrase unconfirmed,yes
+A1.11,A1,Transport,автобус,bus,,spelling and meaning matched a dictionary,no
+A1.11,A1,Transport,көлік,"vehicle, transport",,spelling and meaning matched a dictionary,no
+A1.11,A1,Transport,машина,car,,spelling and meaning matched a dictionary,no
+A1.11,A1,Transport,такси,taxi,,spelling and meaning matched a dictionary,no
+A1.11,A1,Transport,пойыз,train,,spelling and meaning matched a dictionary,no
+A1.11,A1,Transport,ұшақ,aeroplane,,spelling and meaning matched a dictionary,no
+A1.11,A1,Transport,метро,metro,,spelling and meaning matched a dictionary,no
+A1.11,A1,Transport,велосипед,bicycle,,spelling and meaning matched a dictionary,no
+A1.11,A1,Transport,аялдама,stop (bus),,spelling and meaning matched a dictionary,no
+A1.11,A1,Transport,вокзал,railway station,,spelling and meaning matched a dictionary,no
+A1.11,A1,Transport,әуежай,airport,,spelling and meaning matched a dictionary,no
+A1.11,A1,Transport,билет,ticket,,spelling and meaning matched a dictionary,no
+A1.11,A1,Transport,жол,"road, way",,spelling and meaning matched a dictionary,no
+A1.11,A1,Transport,жаяу,on foot,,spelling matched; meaning unconfirmed,yes
+A1.12,A1,Food and drink,тамақ,food; throat,,spelling and meaning matched a dictionary,no
+A1.12,A1,Food and drink,су,water,,spelling and meaning matched a dictionary,no
+A1.12,A1,Food and drink,шай,tea,,spelling and meaning matched a dictionary,no
+A1.12,A1,Food and drink,сүт,milk,,spelling and meaning matched a dictionary,no
+A1.12,A1,Food and drink,кофе,coffee,,spelling and meaning matched a dictionary,no
+A1.12,A1,Food and drink,шырын,juice,,spelling and meaning matched a dictionary,no
+A1.12,A1,Food and drink,нан,bread,,spelling and meaning matched a dictionary,no
+A1.12,A1,Food and drink,ет,meat,,spelling and meaning matched a dictionary,no
+A1.12,A1,Food and drink,балық,fish,,spelling and meaning matched a dictionary,no
+A1.12,A1,Food and drink,тауық,chicken,,spelling and meaning matched a dictionary,no
+A1.12,A1,Food and drink,жұмыртқа,egg,,spelling and meaning matched a dictionary,no
+A1.12,A1,Food and drink,ірімшік,cheese,,spelling and meaning matched a dictionary,no
+A1.12,A1,Food and drink,май,"butter, oil, fat",,spelling and meaning matched a dictionary,no
+A1.12,A1,Food and drink,күріш,rice,,spelling and meaning matched a dictionary,no
+A1.12,A1,Food and drink,қант,sugar,,spelling and meaning matched a dictionary,no
+A1.12,A1,Food and drink,тұз,salt,,spelling and meaning matched a dictionary,no
+A1.12,A1,Food and drink,алма,apple,,spelling and meaning matched a dictionary,no
+A1.12,A1,Food and drink,жеміс,fruit,,spelling and meaning matched a dictionary,no
+A1.12,A1,Food and drink,көкөніс,vegetable,,spelling and meaning matched a dictionary,no
+A1.12,A1,Food and drink,картоп,potato,,spelling and meaning matched a dictionary,no
+A1.12,A1,Food and drink,сорпа,"broth, soup",,spelling and meaning matched a dictionary,no
+A1.12,A1,Food and drink,таңғы ас,breakfast,,spelling and meaning matched a dictionary,no
+A1.12,A1,Food and drink,түскі ас,lunch,,spelling and meaning matched a dictionary,no
+A1.12,A1,Food and drink,кешкі ас,dinner,,spelling and meaning matched a dictionary,no
+A1.12,A1,Food and drink,дәмді,tasty,,spelling matched; meaning unconfirmed,yes
+A1.12,A1,Food and drink,ыстық,hot,,spelling and meaning matched a dictionary,no
+A1.12,A1,Food and drink,суық,cold,,spelling and meaning matched a dictionary,no
+A1.12,A1,Food and drink,қарным ашты,I'm hungry,,not found in dictionary,yes
+A1.12,A1,Food and drink,шөлдедім,I'm thirsty,,not found in dictionary,yes
+A1.12,A1,Food and drink,асыңыз дәмді болсын,enjoy your meal (formal),,not found in dictionary,yes
+A1.13,A1,Shopping and colours,ақша,money,,spelling and meaning matched a dictionary,no
+A1.13,A1,Shopping and colours,теңге,tenge (currency),,spelling and meaning matched a dictionary,no
+A1.13,A1,Shopping and colours,баға,price; mark,,spelling and meaning matched a dictionary,no
+A1.13,A1,Shopping and colours,қанша тұрады?,how much does it cost?,,words matched; phrase unconfirmed,yes
+A1.13,A1,Shopping and colours,қымбат,expensive,,spelling and meaning matched a dictionary,no
+A1.13,A1,Shopping and colours,арзан,cheap,,spelling and meaning matched a dictionary,no
+A1.13,A1,Shopping and colours,маған ... керек,I need ...,,words matched; phrase unconfirmed,yes
+A1.13,A1,Shopping and colours,маған ... беріңізші,please give me ... (formal),,words matched; phrase unconfirmed,yes
+A1.13,A1,Shopping and colours,түс,colour; midday; dream,,spelling and meaning matched a dictionary,no
+A1.13,A1,Shopping and colours,ақ,white,,spelling and meaning matched a dictionary,no
+A1.13,A1,Shopping and colours,қара,black,,spelling and meaning matched a dictionary,no
+A1.13,A1,Shopping and colours,қызыл,red,,spelling and meaning matched a dictionary,no
+A1.13,A1,Shopping and colours,көк,blue,,spelling and meaning matched a dictionary,no
+A1.13,A1,Shopping and colours,жасыл,green,,spelling and meaning matched a dictionary,no
+A1.13,A1,Shopping and colours,сары,yellow,,spelling and meaning matched a dictionary,no
+A1.13,A1,Shopping and colours,киім,clothes,,spelling and meaning matched a dictionary,no
+A1.13,A1,Shopping and colours,аяқ киім,"shoes, footwear",,spelling and meaning matched a dictionary,no
+A1.13,A1,Shopping and colours,көйлек,shirt; dress,,spelling and meaning matched a dictionary,no
+A1.13,A1,Shopping and colours,шалбар,trousers,,spelling matched; meaning unconfirmed,yes
+A1.13,A1,Shopping and colours,бас киім,"hat, headgear",,spelling and meaning matched a dictionary,no
+A1.13,A1,Shopping and colours,сөмке,bag,,spelling and meaning matched a dictionary,no
+A1.14,A1,"Weather, seasons and nature",ауа райы,weather,,spelling and meaning matched a dictionary,no
+A1.14,A1,"Weather, seasons and nature",қыс,winter,,spelling and meaning matched a dictionary,no
+A1.14,A1,"Weather, seasons and nature",көктем,spring,,spelling and meaning matched a dictionary,no
+A1.14,A1,"Weather, seasons and nature",жаз,summer,,spelling and meaning matched a dictionary,no
+A1.14,A1,"Weather, seasons and nature",күз,autumn,,spelling and meaning matched a dictionary,no
+A1.14,A1,"Weather, seasons and nature",жаңбыр,rain,,spelling and meaning matched a dictionary,no
+A1.14,A1,"Weather, seasons and nature",қар,snow,,spelling and meaning matched a dictionary,no
+A1.14,A1,"Weather, seasons and nature",жел,wind,,spelling and meaning matched a dictionary,no
+A1.14,A1,"Weather, seasons and nature",бұлт,cloud,,spelling and meaning matched a dictionary,no
+A1.14,A1,"Weather, seasons and nature",жылы,warm,,spelling and meaning matched a dictionary,no
+A1.14,A1,"Weather, seasons and nature",салқын,cool,,spelling and meaning matched a dictionary,no
+A1.14,A1,"Weather, seasons and nature",тау,mountain,,spelling and meaning matched a dictionary,no
+A1.14,A1,"Weather, seasons and nature",өзен,river,,spelling and meaning matched a dictionary,no
+A1.14,A1,"Weather, seasons and nature",көл,lake,,spelling and meaning matched a dictionary,no
+A1.14,A1,"Weather, seasons and nature",ағаш,tree; wood,,spelling and meaning matched a dictionary,no
+A1.14,A1,"Weather, seasons and nature",гүл,flower,,spelling and meaning matched a dictionary,no
+A1.14,A1,"Weather, seasons and nature",ит,dog,,spelling and meaning matched a dictionary,no
+A1.14,A1,"Weather, seasons and nature",мысық,cat,,spelling and meaning matched a dictionary,no
+A1.14,A1,"Weather, seasons and nature",жылқы,horse,,spelling and meaning matched a dictionary,no
+A1.14,A1,"Weather, seasons and nature",қой,sheep,,spelling and meaning matched a dictionary,no
+A1.15,A1,"Body, linking words and small words",бас,head,,spelling and meaning matched a dictionary,no
+A1.15,A1,"Body, linking words and small words",көз,eye,,spelling and meaning matched a dictionary,no
+A1.15,A1,"Body, linking words and small words",құлақ,ear,,spelling and meaning matched a dictionary,no
+A1.15,A1,"Body, linking words and small words",мұрын,nose,,spelling and meaning matched a dictionary,no
+A1.15,A1,"Body, linking words and small words",ауыз,mouth,,spelling and meaning matched a dictionary,no
+A1.15,A1,"Body, linking words and small words",қол,"hand, arm",,spelling and meaning matched a dictionary,no
+A1.15,A1,"Body, linking words and small words",аяқ,"foot, leg; bowl",,spelling and meaning matched a dictionary,no
+A1.15,A1,"Body, linking words and small words",жүрек,heart,,spelling and meaning matched a dictionary,no
+A1.15,A1,"Body, linking words and small words",басым ауырып тұр,my head aches,,words matched; phrase unconfirmed,yes
+A1.15,A1,"Body, linking words and small words",және,and,,spelling and meaning matched a dictionary,no
+A1.15,A1,"Body, linking words and small words",бірақ,but,,spelling and meaning matched a dictionary,no
+A1.15,A1,"Body, linking words and small words",немесе,or,,spelling and meaning matched a dictionary,no
+A1.15,A1,"Body, linking words and small words",емес,"not (with nouns, adjectives)",,spelling and meaning matched a dictionary,no
+A1.15,A1,"Body, linking words and small words",керек,"necessary, need",,spelling and meaning matched a dictionary,no
+A1.15,A1,"Body, linking words and small words",болады,it is allowed; it will be,,form seen in subtitles only; meaning unconfirmed,yes
+A1.15,A1,"Body, linking words and small words",болмайды,it is not allowed,,form seen in subtitles only; meaning unconfirmed,yes
+A1.15,A1,"Body, linking words and small words",да,"also, too (vowel-harmony variants де/та/те)",,spelling and meaning matched a dictionary,no
+A1.15,A1,"Body, linking words and small words",тек,only,,spelling matched; meaning unconfirmed,yes
+A1.15,A1,"Body, linking words and small words",барлық,all,,spelling and meaning matched a dictionary,no
+A1.15,A1,"Body, linking words and small words",әр,"each, every",,spelling and meaning matched a dictionary,no
+A2.1,A2,Daily routine,ояну,to wake up,verb,spelling and meaning matched a dictionary,no
+A2.1,A2,Daily routine,жуыну,to wash oneself,verb,spelling matched; meaning unconfirmed,yes
+A2.1,A2,Daily routine,киіну,to get dressed,verb,spelling matched; meaning unconfirmed,yes
+A2.1,A2,Daily routine,шешіну,to undress,verb,spelling and meaning matched a dictionary,no
+A2.1,A2,Daily routine,тарану,to comb one's hair,verb,not found in dictionary,yes
+A2.1,A2,Daily routine,дайындау,to prepare,verb,spelling and meaning matched a dictionary,no
+A2.1,A2,Daily routine,пісіру,"to cook, bake",verb,spelling and meaning matched a dictionary,no
+A2.1,A2,Daily routine,жинау,to gather; to tidy,verb,spelling matched; meaning unconfirmed,yes
+A2.1,A2,Daily routine,жуу,to wash (something),verb,spelling and meaning matched a dictionary,no
+A2.1,A2,Daily routine,демалу,to rest,verb,spelling and meaning matched a dictionary,no
+A2.1,A2,Daily routine,бастау,to begin (something),verb,spelling and meaning matched a dictionary,no
+A2.1,A2,Daily routine,аяқтау,to finish (something),verb,spelling matched; meaning unconfirmed,yes
+A2.1,A2,Daily routine,кешігу,to be late,verb,spelling matched; meaning unconfirmed,yes
+A2.1,A2,Daily routine,асығу,to hurry,verb,spelling and meaning matched a dictionary,no
+A2.1,A2,Daily routine,күту,to wait,verb,spelling and meaning matched a dictionary,no
+A2.1,A2,Daily routine,қайту,to return,verb,spelling and meaning matched a dictionary,no
+A2.1,A2,Daily routine,әдетте,usually,,spelling and meaning matched a dictionary,no
+A2.1,A2,Daily routine,әрқашан,always,,spelling and meaning matched a dictionary,no
+A2.1,A2,Daily routine,кейде,sometimes,,spelling matched; meaning unconfirmed,yes
+A2.1,A2,Daily routine,жиі,often,,spelling and meaning matched a dictionary,no
+A2.1,A2,Daily routine,сирек,rarely,,spelling and meaning matched a dictionary,no
+A2.1,A2,Daily routine,ешқашан,never,,spelling and meaning matched a dictionary,no
+A2.1,A2,Daily routine,ерте,early,,spelling and meaning matched a dictionary,no
+A2.1,A2,Daily routine,күн сайын,every day,,spelling and meaning matched a dictionary,no
+A2.1,A2,Daily routine,кейін,"after, later",,spelling and meaning matched a dictionary,no
+A2.1,A2,Daily routine,бұрын,"before, formerly",,spelling matched; meaning unconfirmed,yes
+A2.2,A2,Housing and household,қабат,"floor, storey; layer",,spelling and meaning matched a dictionary,no
+A2.2,A2,Housing and household,баспалдақ,stairs,,spelling matched; meaning unconfirmed,yes
+A2.2,A2,Housing and household,жатын бөлме,bedroom,,words matched; phrase unconfirmed,yes
+A2.2,A2,Housing and household,қонақ бөлме,living room,,spelling and meaning matched a dictionary,no
+A2.2,A2,Housing and household,жуынатын бөлме,bathroom,,not found in dictionary,yes
+A2.2,A2,Housing and household,еден,floor (surface),,spelling and meaning matched a dictionary,no
+A2.2,A2,Housing and household,қабырға,wall; rib,,spelling and meaning matched a dictionary,no
+A2.2,A2,Housing and household,төбе,ceiling; hill,,spelling and meaning matched a dictionary,no
+A2.2,A2,Housing and household,жиһаз,furniture,,spelling and meaning matched a dictionary,no
+A2.2,A2,Housing and household,тоңазытқыш,refrigerator,,spelling and meaning matched a dictionary,no
+A2.2,A2,Housing and household,кір жуғыш машина,washing machine,,words matched; phrase unconfirmed,yes
+A2.2,A2,Housing and household,пеш,"stove, oven",,spelling and meaning matched a dictionary,no
+A2.2,A2,Housing and household,ыдыс,dishes,,spelling matched; meaning unconfirmed,yes
+A2.2,A2,Housing and household,қасық,spoon,,spelling and meaning matched a dictionary,no
+A2.2,A2,Housing and household,шанышқы,fork,,spelling and meaning matched a dictionary,no
+A2.2,A2,Housing and household,пышақ,knife,,spelling and meaning matched a dictionary,no
+A2.2,A2,Housing and household,кесе,"tea bowl, cup",,spelling and meaning matched a dictionary,no
+A2.2,A2,Housing and household,табақ,"plate, dish",,spelling and meaning matched a dictionary,no
+A2.2,A2,Housing and household,сабын,soap,,spelling and meaning matched a dictionary,no
+A2.2,A2,Housing and household,сүлгі,towel,,spelling and meaning matched a dictionary,no
+A2.2,A2,Housing and household,көрпе,"blanket, quilt",,spelling and meaning matched a dictionary,no
+A2.2,A2,Housing and household,жастық,pillow; youth,,spelling and meaning matched a dictionary,no
+A2.2,A2,Housing and household,жалға алу,to rent (as tenant),verb,words matched; phrase unconfirmed,yes
+A2.2,A2,Housing and household,көшу,to move house,verb,spelling matched; meaning unconfirmed,yes
+A2.2,A2,Housing and household,таза,clean,,spelling and meaning matched a dictionary,no
+A2.2,A2,Housing and household,лас,dirty,,spelling matched; meaning unconfirmed,yes
+A2.2,A2,Housing and household,кең,"wide, spacious",,spelling and meaning matched a dictionary,no
+A2.2,A2,Housing and household,тар,"narrow, tight",,spelling and meaning matched a dictionary,no
+A2.3,A2,Extended family and life events,туыс,relative,,spelling and meaning matched a dictionary,no
+A2.3,A2,Extended family and life events,апа,aunt; elder sister; polite address to an older woman,,spelling and meaning matched a dictionary,no
+A2.3,A2,Extended family and life events,немере,grandchild,,spelling and meaning matched a dictionary,no
+A2.3,A2,Extended family and life events,жиен,child of a sister or daughter,,spelling matched; meaning unconfirmed,yes
+A2.3,A2,Extended family and life events,нағашы,relative on the mother's side,,spelling and meaning matched a dictionary,no
+A2.3,A2,Extended family and life events,келін,daughter-in-law,,spelling matched; meaning unconfirmed,yes
+A2.3,A2,Extended family and life events,жеңге,elder brother's wife,,not found in dictionary,yes
+A2.3,A2,Extended family and life events,жезде,elder sister's husband,,spelling matched; meaning unconfirmed,yes
+A2.3,A2,Extended family and life events,қайын ата,father-in-law,,not found in dictionary,yes
+A2.3,A2,Extended family and life events,қайын ене,mother-in-law,,not found in dictionary,yes
+A2.3,A2,Extended family and life events,егіз,twin,,spelling and meaning matched a dictionary,no
+A2.3,A2,Extended family and life events,балдыз,wife's younger sibling (for a man),,spelling matched; meaning unconfirmed,yes
+A2.3,A2,Extended family and life events,үйлену,to marry (of a man),verb,spelling and meaning matched a dictionary,no
+A2.3,A2,Extended family and life events,тұрмысқа шығу,to marry (of a woman),verb,not found in dictionary,yes
+A2.3,A2,Extended family and life events,туу,to be born; to give birth,verb,spelling matched; meaning unconfirmed,yes
+A2.3,A2,Extended family and life events,өмір,life,,spelling and meaning matched a dictionary,no
+A2.3,A2,Extended family and life events,балалық шақ,childhood,,words matched; phrase unconfirmed,yes
+A2.3,A2,Extended family and life events,үлкендер,"adults, elders",,spelling and meaning matched a dictionary,no
+A2.3,A2,Extended family and life events,сәби,baby,,spelling matched; meaning unconfirmed,yes
+A2.3,A2,Extended family and life events,жігіт,young man,,spelling and meaning matched a dictionary,no
+A2.4,A2,Appearance and character,мінез,character,,spelling and meaning matched a dictionary,no
+A2.4,A2,Appearance and character,сұлу,beautiful (of a person),,spelling and meaning matched a dictionary,no
+A2.4,A2,Appearance and character,арық,thin,,spelling matched; meaning unconfirmed,yes
+A2.4,A2,Appearance and character,толық,full; plump,,spelling matched; meaning unconfirmed,yes
+A2.4,A2,Appearance and character,шаш,hair,,spelling and meaning matched a dictionary,no
+A2.4,A2,Appearance and character,бет,face; page,,spelling and meaning matched a dictionary,no
+A2.4,A2,Appearance and character,бойы ұзын,tall (of a person),,words matched; phrase unconfirmed,yes
+A2.4,A2,Appearance and character,ақылды,clever,,spelling and meaning matched a dictionary,no
+A2.4,A2,Appearance and character,мейірімді,kind,,spelling and meaning matched a dictionary,no
+A2.4,A2,Appearance and character,көңілді,cheerful,,spelling matched; meaning unconfirmed,yes
+A2.4,A2,Appearance and character,сабырлы,"calm, patient",,spelling matched; meaning unconfirmed,yes
+A2.4,A2,Appearance and character,еңбекқор,hard-working,,spelling matched; meaning unconfirmed,yes
+A2.4,A2,Appearance and character,жалқау,lazy,,spelling and meaning matched a dictionary,no
+A2.4,A2,Appearance and character,адал,honest,,spelling and meaning matched a dictionary,no
+A2.4,A2,Appearance and character,батыл,brave,,spelling matched; meaning unconfirmed,yes
+A2.4,A2,Appearance and character,ұялшақ,shy,,spelling and meaning matched a dictionary,no
+A2.4,A2,Appearance and character,күшті,strong,,spelling and meaning matched a dictionary,no
+A2.4,A2,Appearance and character,әлсіз,weak,,spelling and meaning matched a dictionary,no
+A2.4,A2,Appearance and character,ұқсас,similar,,spelling matched; meaning unconfirmed,yes
+A2.5,A2,City and transport in use,ғимарат,building,,spelling and meaning matched a dictionary,no
+A2.5,A2,City and transport in use,алаң,square; field,,spelling and meaning matched a dictionary,no
+A2.5,A2,City and transport in use,көпір,bridge,,spelling and meaning matched a dictionary,no
+A2.5,A2,City and transport in use,бағдаршам,traffic light,,not found in dictionary,yes
+A2.5,A2,City and transport in use,бұрылыс,"turn, bend",,spelling matched; meaning unconfirmed,yes
+A2.5,A2,City and transport in use,бұрылу,to turn,verb,spelling matched; meaning unconfirmed,yes
+A2.5,A2,City and transport in use,өту,"to cross, pass",verb,spelling and meaning matched a dictionary,no
+A2.5,A2,City and transport in use,тоқтау,to stop,verb,spelling and meaning matched a dictionary,no
+A2.5,A2,City and transport in use,міну,"to get on, ride",verb,spelling and meaning matched a dictionary,no
+A2.5,A2,City and transport in use,түсу,"to get off, go down",verb,spelling matched; meaning unconfirmed,yes
+A2.5,A2,City and transport in use,жүргізу,to drive; to conduct,verb,spelling and meaning matched a dictionary,no
+A2.5,A2,City and transport in use,орталық,centre; central,,spelling and meaning matched a dictionary,no
+A2.5,A2,City and transport in use,мұражай,museum,,spelling and meaning matched a dictionary,no
+A2.5,A2,City and transport in use,театр,theatre,,spelling and meaning matched a dictionary,no
+A2.5,A2,City and transport in use,кинотеатр,cinema,,spelling and meaning matched a dictionary,no
+A2.5,A2,City and transport in use,пошта,"post office, post",,spelling and meaning matched a dictionary,no
+A2.5,A2,City and transport in use,полиция,police,,spelling and meaning matched a dictionary,no
+A2.5,A2,City and transport in use,мешіт,mosque,,spelling and meaning matched a dictionary,no
+A2.5,A2,City and transport in use,бұрыш,corner; pepper,,spelling and meaning matched a dictionary,no
+A2.5,A2,City and transport in use,қарама-қарсы,opposite,,spelling matched; meaning unconfirmed,yes
+A2.5,A2,City and transport in use,жанында,"next to, beside",,spelling matched; meaning unconfirmed,yes
+A2.5,A2,City and transport in use,ішінде,inside,,spelling matched; meaning unconfirmed,yes
+A2.5,A2,City and transport in use,алдында,in front of; before,,spelling matched; meaning unconfirmed,yes
+A2.5,A2,City and transport in use,артында,behind,,spelling and meaning matched a dictionary,no
+A2.5,A2,City and transport in use,астында,under,,spelling and meaning matched a dictionary,no
+A2.5,A2,City and transport in use,үстінде,on top of,,spelling matched; meaning unconfirmed,yes
+A2.5,A2,City and transport in use,арасында,between,,spelling and meaning matched a dictionary,no
+A2.5,A2,City and transport in use,кептеліс,traffic jam,,not found in dictionary,yes
+A2.5,A2,City and transport in use,жолақы,fare,,not found in dictionary,yes
+A2.6,A2,Cooking and eating out,ас мәзірі,menu,,not found in dictionary,yes
+A2.6,A2,Cooking and eating out,даяшы,waiter,,spelling and meaning matched a dictionary,no
+A2.6,A2,Cooking and eating out,тапсырыс беру,to order,verb,spelling and meaning matched a dictionary,no
+A2.6,A2,Cooking and eating out,есепшот,bill,,spelling and meaning matched a dictionary,no
+A2.6,A2,Cooking and eating out,қонақ,guest,,spelling and meaning matched a dictionary,no
+A2.6,A2,Cooking and eating out,сәбіз,carrot,,spelling and meaning matched a dictionary,no
+A2.6,A2,Cooking and eating out,пияз,onion,,spelling and meaning matched a dictionary,no
+A2.6,A2,Cooking and eating out,қырыққабат,cabbage,,spelling and meaning matched a dictionary,no
+A2.6,A2,Cooking and eating out,қызанақ,tomato,,spelling and meaning matched a dictionary,no
+A2.6,A2,Cooking and eating out,қияр,cucumber,,spelling and meaning matched a dictionary,no
+A2.6,A2,Cooking and eating out,жүзім,grapes,,spelling matched; meaning unconfirmed,yes
+A2.6,A2,Cooking and eating out,өрік,apricot,,spelling and meaning matched a dictionary,no
+A2.6,A2,Cooking and eating out,қарбыз,watermelon,,spelling and meaning matched a dictionary,no
+A2.6,A2,Cooking and eating out,қауын,melon,,spelling and meaning matched a dictionary,no
+A2.6,A2,Cooking and eating out,бал,honey,,spelling and meaning matched a dictionary,no
+A2.6,A2,Cooking and eating out,қаймақ,"sour cream, cream",,spelling and meaning matched a dictionary,no
+A2.6,A2,Cooking and eating out,айран,ayran (fermented milk drink),,spelling matched; meaning unconfirmed,yes
+A2.6,A2,Cooking and eating out,бауырсақ,baursak (fried dough),,spelling matched; meaning unconfirmed,yes
+A2.6,A2,Cooking and eating out,қазы,kazy (horse-meat sausage),,spelling matched; meaning unconfirmed,yes
+A2.6,A2,Cooking and eating out,ұн,flour,,spelling and meaning matched a dictionary,no
+A2.6,A2,Cooking and eating out,тәтті,sweet,,spelling and meaning matched a dictionary,no
+A2.6,A2,Cooking and eating out,ащы,bitter; spicy,,spelling and meaning matched a dictionary,no
+A2.6,A2,Cooking and eating out,тұзды,salty,,spelling matched; meaning unconfirmed,yes
+A2.6,A2,Cooking and eating out,қышқыл,sour; acid,,spelling and meaning matched a dictionary,no
+A2.6,A2,Cooking and eating out,піскен,"cooked, ripe",,spelling matched; meaning unconfirmed,yes
+A2.6,A2,Cooking and eating out,қайнату,to boil (something),verb,spelling matched; meaning unconfirmed,yes
+A2.6,A2,Cooking and eating out,турау,to chop,verb,spelling matched; meaning unconfirmed,yes
+A2.6,A2,Cooking and eating out,тою,to be full,verb,spelling matched; meaning unconfirmed,yes
+A2.7,A2,Shopping and clothes,сауда,"trade, shopping",,spelling and meaning matched a dictionary,no
+A2.7,A2,Shopping and clothes,сатып алушы,"buyer, customer",,words matched; phrase unconfirmed,yes
+A2.7,A2,Shopping and clothes,сату,to sell,verb,spelling and meaning matched a dictionary,no
+A2.7,A2,Shopping and clothes,төлеу,to pay,verb,spelling and meaning matched a dictionary,no
+A2.7,A2,Shopping and clothes,қолма-қол ақша,cash,,spelling and meaning matched a dictionary,no
+A2.7,A2,Shopping and clothes,карта,card; map,,spelling and meaning matched a dictionary,no
+A2.7,A2,Shopping and clothes,жеңілдік,discount,,spelling and meaning matched a dictionary,no
+A2.7,A2,Shopping and clothes,өлшем,"size, measurement",,spelling and meaning matched a dictionary,no
+A2.7,A2,Shopping and clothes,киіп көру,to try on,verb,words matched; phrase unconfirmed,yes
+A2.7,A2,Shopping and clothes,кию,"to put on, wear",verb,spelling and meaning matched a dictionary,no
+A2.7,A2,Shopping and clothes,күртеше,jacket,,spelling matched; meaning unconfirmed,yes
+A2.7,A2,Shopping and clothes,тон,"fur coat, sheepskin coat",,spelling matched; meaning unconfirmed,yes
+A2.7,A2,Shopping and clothes,етік,boots,,spelling and meaning matched a dictionary,no
+A2.7,A2,Shopping and clothes,қолғап,gloves,,spelling matched; meaning unconfirmed,yes
+A2.7,A2,Shopping and clothes,шұлық,socks,,spelling matched; meaning unconfirmed,yes
+A2.7,A2,Shopping and clothes,белдемше,skirt,,spelling and meaning matched a dictionary,no
+A2.7,A2,Shopping and clothes,жейде,shirt (men's),,spelling and meaning matched a dictionary,no
+A2.7,A2,Shopping and clothes,орамал,"headscarf, kerchief",,spelling matched; meaning unconfirmed,yes
+A2.7,A2,Shopping and clothes,киіз,felt,,spelling matched; meaning unconfirmed,yes
+A2.7,A2,Shopping and clothes,әмиян,"purse, wallet",,spelling and meaning matched a dictionary,no
+A2.7,A2,Shopping and clothes,кезек,queue; turn,,spelling and meaning matched a dictionary,no
+A2.7,A2,Shopping and clothes,ашық,open,,spelling and meaning matched a dictionary,no
+A2.7,A2,Shopping and clothes,жабық,closed,,spelling matched; meaning unconfirmed,yes
+A2.7,A2,Shopping and clothes,таңдау,to choose; choice,verb,spelling and meaning matched a dictionary,no
+A2.7,A2,Shopping and clothes,қайтару,to return (something),verb,spelling and meaning matched a dictionary,no
+A2.7,A2,Shopping and clothes,айырбастау,to exchange,verb,spelling and meaning matched a dictionary,no
+A2.7,A2,Shopping and clothes,сұр,grey,,spelling and meaning matched a dictionary,no
+A2.7,A2,Shopping and clothes,қоңыр,brown,,spelling and meaning matched a dictionary,no
+A2.7,A2,Shopping and clothes,күлгін,purple,,spelling matched; meaning unconfirmed,yes
+A2.8,A2,School and study,емтихан,exam,,spelling and meaning matched a dictionary,no
+A2.8,A2,School and study,тапсыру,to hand in; to take (an exam),verb,spelling matched; meaning unconfirmed,yes
+A2.8,A2,School and study,үй тапсырмасы,homework,,not found in dictionary,yes
+A2.8,A2,School and study,жаттығу,exercise; to train,,spelling and meaning matched a dictionary,no
+A2.8,A2,School and study,қате,mistake,,spelling and meaning matched a dictionary,no
+A2.8,A2,School and study,дұрыс,correct,,spelling and meaning matched a dictionary,no
+A2.8,A2,School and study,аударма,translation,,spelling and meaning matched a dictionary,no
+A2.8,A2,School and study,аудару,to translate,verb,spelling and meaning matched a dictionary,no
+A2.8,A2,School and study,сөздік,dictionary,,spelling and meaning matched a dictionary,no
+A2.8,A2,School and study,сөйлем,sentence,,spelling and meaning matched a dictionary,no
+A2.8,A2,School and study,әріп,letter (alphabet),,spelling and meaning matched a dictionary,no
+A2.8,A2,School and study,хат,letter (mail),,spelling and meaning matched a dictionary,no
+A2.8,A2,School and study,үйрену,to learn,verb,spelling matched; meaning unconfirmed,yes
+A2.8,A2,School and study,үйрету,to teach,verb,spelling matched; meaning unconfirmed,yes
+A2.8,A2,School and study,есте сақтау,to memorise,verb,spelling matched; meaning unconfirmed,yes
+A2.8,A2,School and study,ұмыту,to forget,verb,spelling and meaning matched a dictionary,no
+A2.8,A2,School and study,түсіндіру,to explain,verb,spelling and meaning matched a dictionary,no
+A2.8,A2,School and study,математика,mathematics,,spelling and meaning matched a dictionary,no
+A2.8,A2,School and study,тарих,history,,spelling and meaning matched a dictionary,no
+A2.8,A2,School and study,ғылым,science,,spelling and meaning matched a dictionary,no
+A2.8,A2,School and study,курс,course,,spelling and meaning matched a dictionary,no
+A2.8,A2,School and study,кесте,timetable; table; embroidery,,spelling and meaning matched a dictionary,no
+A2.8,A2,School and study,үзіліс,break,,spelling matched; meaning unconfirmed,yes
+A2.8,A2,School and study,мәтін,text,,spelling and meaning matched a dictionary,no
+A2.8,A2,School and study,мысал,example,,spelling and meaning matched a dictionary,no
+A2.9,A2,Health,денсаулық,health,,spelling and meaning matched a dictionary,no
+A2.9,A2,Health,ауру,illness; ill,,spelling and meaning matched a dictionary,no
+A2.9,A2,Health,сырқат,sick person; illness,,spelling matched; meaning unconfirmed,yes
+A2.9,A2,Health,ауыру,"to hurt, be ill",verb,spelling matched; meaning unconfirmed,yes
+A2.9,A2,Health,науқас,patient,,spelling and meaning matched a dictionary,no
+A2.9,A2,Health,емдеу,"to treat, cure",verb,spelling and meaning matched a dictionary,no
+A2.9,A2,Health,дәрі,medicine,,spelling and meaning matched a dictionary,no
+A2.9,A2,Health,тұмау,flu,,spelling and meaning matched a dictionary,no
+A2.9,A2,Health,жөтел,cough,,spelling and meaning matched a dictionary,no
+A2.9,A2,Health,қызу,"fever, temperature",,spelling matched; meaning unconfirmed,yes
+A2.9,A2,Health,тіс,tooth,,spelling and meaning matched a dictionary,no
+A2.9,A2,Health,іш,"stomach, belly; inside",,spelling and meaning matched a dictionary,no
+A2.9,A2,Health,арқа,back,,spelling and meaning matched a dictionary,no
+A2.9,A2,Health,мойын,neck,,spelling and meaning matched a dictionary,no
+A2.9,A2,Health,саусақ,finger,,spelling and meaning matched a dictionary,no
+A2.9,A2,Health,тізе,knee,,spelling and meaning matched a dictionary,no
+A2.9,A2,Health,қан,blood,,spelling and meaning matched a dictionary,no
+A2.9,A2,Health,жедел жәрдем,ambulance,,words matched; phrase unconfirmed,yes
+A2.9,A2,Health,көмек,help,,spelling matched; meaning unconfirmed,yes
+A2.9,A2,Health,көмектесу,to help,verb,spelling and meaning matched a dictionary,no
+A2.9,A2,Health,жазылу,to recover; to enrol,verb,spelling matched; meaning unconfirmed,yes
+A2.9,A2,Health,шаршау,to get tired,verb,spelling matched; meaning unconfirmed,yes
+A2.9,A2,Health,дене,body,,spelling and meaning matched a dictionary,no
+A2.9,A2,Health,дені сау,healthy,,not found in dictionary,yes
+A2.9,A2,Health,тез жазылыңыз,get well soon (formal),,not found in dictionary,yes
+A2.10,A2,Work,қызметкер,employee,,spelling matched; meaning unconfirmed,yes
+A2.10,A2,Work,қызмет,service; position,,spelling and meaning matched a dictionary,no
+A2.10,A2,Work,кеңсе,office,,spelling and meaning matched a dictionary,no
+A2.10,A2,Work,компания,company,,spelling and meaning matched a dictionary,no
+A2.10,A2,Work,бастық,boss,,spelling and meaning matched a dictionary,no
+A2.10,A2,Work,әріптес,colleague,,spelling and meaning matched a dictionary,no
+A2.10,A2,Work,жиналыс,meeting,,spelling matched; meaning unconfirmed,yes
+A2.10,A2,Work,жалақы,salary,,spelling matched; meaning unconfirmed,yes
+A2.10,A2,Work,жұмыс істеу,to work,verb,spelling and meaning matched a dictionary,no
+A2.10,A2,Work,заңгер,lawyer,,spelling matched; meaning unconfirmed,yes
+A2.10,A2,Work,аспаз,cook,,spelling matched; meaning unconfirmed,yes
+A2.10,A2,Work,шаштараз,hairdresser,,spelling and meaning matched a dictionary,no
+A2.10,A2,Work,есепші,accountant,,spelling and meaning matched a dictionary,no
+A2.10,A2,Work,аудармашы,"translator, interpreter",,spelling and meaning matched a dictionary,no
+A2.10,A2,Work,мейірбике,nurse,,form seen in subtitles only; meaning unconfirmed,yes
+A2.10,A2,Work,құрылысшы,builder,,not found in dictionary,yes
+A2.10,A2,Work,фермер,farmer,,spelling and meaning matched a dictionary,no
+A2.10,A2,Work,құжат,document,,spelling and meaning matched a dictionary,no
+A2.10,A2,Work,қоңырау шалу,to phone,verb,spelling matched; meaning unconfirmed,yes
+A2.10,A2,Work,хабарласу,to get in touch,verb,spelling matched; meaning unconfirmed,yes
+A2.10,A2,Work,хабарлама,"message, announcement",,spelling and meaning matched a dictionary,no
+A2.11,A2,Leisure and feelings,спорт,sport,,spelling and meaning matched a dictionary,no
+A2.11,A2,Leisure and feelings,ойнау,to play,verb,spelling and meaning matched a dictionary,no
+A2.11,A2,Leisure and feelings,ойын,game,,spelling and meaning matched a dictionary,no
+A2.11,A2,Leisure and feelings,футбол,football,,spelling and meaning matched a dictionary,no
+A2.11,A2,Leisure and feelings,жүзу,to swim,verb,spelling and meaning matched a dictionary,no
+A2.11,A2,Leisure and feelings,жүгіру,to run,verb,spelling and meaning matched a dictionary,no
+A2.11,A2,Leisure and feelings,шахмат,chess,,spelling and meaning matched a dictionary,no
+A2.11,A2,Leisure and feelings,музыка,music,,spelling and meaning matched a dictionary,no
+A2.11,A2,Leisure and feelings,ән айту,to sing,verb,spelling and meaning matched a dictionary,no
+A2.11,A2,Leisure and feelings,ән,song,,spelling and meaning matched a dictionary,no
+A2.11,A2,Leisure and feelings,би,dance,,spelling and meaning matched a dictionary,no
+A2.11,A2,Leisure and feelings,билеу,to dance,verb,spelling and meaning matched a dictionary,no
+A2.11,A2,Leisure and feelings,сурет салу,to draw,verb,spelling matched; meaning unconfirmed,yes
+A2.11,A2,Leisure and feelings,фильм,film,,spelling and meaning matched a dictionary,no
+A2.11,A2,Leisure and feelings,кітап оқу,to read books,verb,words matched; phrase unconfirmed,yes
+A2.11,A2,Leisure and feelings,серуендеу,to go for a walk,verb,spelling and meaning matched a dictionary,no
+A2.11,A2,Leisure and feelings,қуану,to be glad,verb,spelling matched; meaning unconfirmed,yes
+A2.11,A2,Leisure and feelings,қуанышты,"happy, glad",,spelling and meaning matched a dictionary,no
+A2.11,A2,Leisure and feelings,ренжу,"to be offended, upset",verb,spelling matched; meaning unconfirmed,yes
+A2.11,A2,Leisure and feelings,қорқу,to be afraid,verb,spelling and meaning matched a dictionary,no
+A2.11,A2,Leisure and feelings,жылау,to cry,verb,spelling and meaning matched a dictionary,no
+A2.11,A2,Leisure and feelings,күлу,to laugh,verb,spelling and meaning matched a dictionary,no
+A2.11,A2,Leisure and feelings,ұнату,to like,verb,spelling and meaning matched a dictionary,no
+A2.11,A2,Leisure and feelings,ұнау,to be pleasing (маған ұнайды: I like it),verb,spelling matched; meaning unconfirmed,yes
+A2.11,A2,Leisure and feelings,сағыну,to miss (someone),verb,spelling and meaning matched a dictionary,no
+A2.11,A2,Leisure and feelings,сүю,to love; to kiss,verb,spelling and meaning matched a dictionary,no
+A2.11,A2,Leisure and feelings,бақытты,happy,,spelling and meaning matched a dictionary,no
+A2.11,A2,Leisure and feelings,ашулану,to get angry,verb,spelling matched; meaning unconfirmed,yes
+A2.11,A2,Leisure and feelings,таң қалу,to be surprised,verb,spelling matched; meaning unconfirmed,yes
+A2.11,A2,Leisure and feelings,менің ойымша,in my opinion,,words matched; phrase unconfirmed,yes
+A2.12,A2,"Weather, nature and months",аспан,sky,,spelling and meaning matched a dictionary,no
+A2.12,A2,"Weather, nature and months",жұлдыз,star,,spelling and meaning matched a dictionary,no
+A2.12,A2,"Weather, nature and months",найзағай,lightning,,spelling and meaning matched a dictionary,no
+A2.12,A2,"Weather, nature and months",тұман,fog,,spelling and meaning matched a dictionary,no
+A2.12,A2,"Weather, nature and months",боран,snowstorm,,spelling matched; meaning unconfirmed,yes
+A2.12,A2,"Weather, nature and months",аяз,frost,,spelling and meaning matched a dictionary,no
+A2.12,A2,"Weather, nature and months",мұз,ice,,spelling and meaning matched a dictionary,no
+A2.12,A2,"Weather, nature and months",градус,degree,,spelling and meaning matched a dictionary,no
+A2.12,A2,"Weather, nature and months",күн шығып тұр,the sun is shining,,words matched; phrase unconfirmed,yes
+A2.12,A2,"Weather, nature and months",жаңбыр жауып тұр,it is raining,,words matched; phrase unconfirmed,yes
+A2.12,A2,"Weather, nature and months",орман,forest,,spelling and meaning matched a dictionary,no
+A2.12,A2,"Weather, nature and months",дала,steppe,,spelling matched; meaning unconfirmed,yes
+A2.12,A2,"Weather, nature and months",шөп,grass,,spelling and meaning matched a dictionary,no
+A2.12,A2,"Weather, nature and months",жануар,animal,,spelling and meaning matched a dictionary,no
+A2.12,A2,"Weather, nature and months",сиыр,cow,,spelling and meaning matched a dictionary,no
+A2.12,A2,"Weather, nature and months",түйе,camel,,spelling and meaning matched a dictionary,no
+A2.12,A2,"Weather, nature and months",қасқыр,wolf,,spelling and meaning matched a dictionary,no
+A2.12,A2,"Weather, nature and months",құс,bird,,spelling and meaning matched a dictionary,no
+A2.12,A2,"Weather, nature and months",қаңтар,January,,spelling and meaning matched a dictionary,no
+A2.12,A2,"Weather, nature and months",ақпан,February,,spelling and meaning matched a dictionary,no
+A2.12,A2,"Weather, nature and months",сәуір,April,,spelling and meaning matched a dictionary,no
+A2.12,A2,"Weather, nature and months",мамыр,May,,spelling and meaning matched a dictionary,no
+A2.12,A2,"Weather, nature and months",маусым,June; season,,spelling and meaning matched a dictionary,no
+A2.12,A2,"Weather, nature and months",шілде,July,,spelling and meaning matched a dictionary,no
+A2.12,A2,"Weather, nature and months",тамыз,August,,spelling and meaning matched a dictionary,no
+A2.12,A2,"Weather, nature and months",қыркүйек,September,,spelling and meaning matched a dictionary,no
+A2.12,A2,"Weather, nature and months",қазан,October; cauldron,,spelling and meaning matched a dictionary,no
+A2.12,A2,"Weather, nature and months",қараша,November,,spelling and meaning matched a dictionary,no
+A2.12,A2,"Weather, nature and months",желтоқсан,December,,spelling and meaning matched a dictionary,no
+A2.13,A2,Travel,саяхат,"travel, journey",,spelling and meaning matched a dictionary,no
+A2.13,A2,Travel,саяхаттау,to travel,verb,spelling and meaning matched a dictionary,no
+A2.13,A2,Travel,жолаушы,passenger,,spelling and meaning matched a dictionary,no
+A2.13,A2,Travel,шекара,border,,spelling matched; meaning unconfirmed,yes
+A2.13,A2,Travel,төлқұжат,passport,,spelling and meaning matched a dictionary,no
+A2.13,A2,Travel,елші,ambassador,,spelling and meaning matched a dictionary,no
+A2.13,A2,Travel,шетел,foreign country,,spelling matched; meaning unconfirmed,yes
+A2.13,A2,Travel,шетелдік,foreigner; foreign,,spelling and meaning matched a dictionary,no
+A2.13,A2,Travel,ел,country; people,,spelling and meaning matched a dictionary,no
+A2.13,A2,Travel,жүк,"luggage, load",,spelling and meaning matched a dictionary,no
+A2.13,A2,Travel,ұшу,to fly,verb,spelling and meaning matched a dictionary,no
+A2.13,A2,Travel,келу уақыты,arrival time,,words matched; phrase unconfirmed,yes
+A2.13,A2,Travel,брондау,to book,verb,not found in dictionary,yes
+A2.13,A2,Travel,бос,"free, vacant; empty",,spelling and meaning matched a dictionary,no
+A2.13,A2,Travel,жағажай,beach,,spelling and meaning matched a dictionary,no
+A2.13,A2,Travel,теңіз,sea,,spelling and meaning matched a dictionary,no
+A2.13,A2,Travel,демалыс,"holiday, rest",,spelling and meaning matched a dictionary,no
+A2.13,A2,Travel,турист,tourist,,spelling and meaning matched a dictionary,no
+A2.13,A2,Travel,жоспар,plan,,spelling and meaning matched a dictionary,no
+A2.13,A2,Travel,жоспарлау,to plan,verb,spelling and meaning matched a dictionary,no
+A2.13,A2,Travel,сақ болыңыз,be careful (formal),,words matched; phrase unconfirmed,yes
+A2.13,A2,Travel,жолыңыз болсын,"have a good trip, good luck (formal)",,not found in dictionary,yes
+A2.13,A2,Travel,солтүстік,north,,spelling and meaning matched a dictionary,no
+A2.13,A2,Travel,оңтүстік,south,,spelling and meaning matched a dictionary,no
+A2.13,A2,Travel,шығыс,east,,spelling and meaning matched a dictionary,no
+A2.13,A2,Travel,батыс,west,,spelling and meaning matched a dictionary,no
+A2.14,A2,Traditions and holidays,мереке,"holiday, celebration",,spelling matched; meaning unconfirmed,yes
+A2.14,A2,Traditions and holidays,Наурыз,Nauryz (spring new year); March,,spelling and meaning matched a dictionary,no
+A2.14,A2,Traditions and holidays,той,"feast, wedding party",,spelling and meaning matched a dictionary,no
+A2.14,A2,Traditions and holidays,сыйлық,gift,,spelling matched; meaning unconfirmed,yes
+A2.14,A2,Traditions and holidays,сыйлау,to give as a gift; to respect,verb,spelling matched; meaning unconfirmed,yes
+A2.14,A2,Traditions and holidays,құттықтау,to congratulate; congratulation,verb,spelling and meaning matched a dictionary,no
+A2.14,A2,Traditions and holidays,құтты болсын!,congratulations!,,words matched; phrase unconfirmed,yes
+A2.14,A2,Traditions and holidays,туған күніңізбен!,happy birthday! (formal),,not found in dictionary,yes
+A2.14,A2,Traditions and holidays,Жаңа жыл,New Year,,words matched; phrase unconfirmed,yes
+A2.14,A2,Traditions and holidays,дастарқан,"spread table, tablecloth",,spelling and meaning matched a dictionary,no
+A2.14,A2,Traditions and holidays,дәстүр,tradition,,spelling and meaning matched a dictionary,no
+A2.14,A2,Traditions and holidays,киіз үй,yurt,,spelling matched; meaning unconfirmed,yes
+A2.14,A2,Traditions and holidays,домбыра,dombra (two-stringed instrument),,spelling matched; meaning unconfirmed,yes
+A2.14,A2,Traditions and holidays,ұлттық,national,,spelling and meaning matched a dictionary,no
+A2.14,A2,Traditions and holidays,ет асу,to cook meat (as for besbarmak),verb,words matched; phrase unconfirmed,yes
+A2.14,A2,Traditions and holidays,қымыз,kumis (fermented mare's milk),,spelling matched; meaning unconfirmed,yes
+A2.14,A2,Traditions and holidays,наурыз көже,Nauryz soup,,words matched; phrase unconfirmed,yes
+A2.14,A2,Traditions and holidays,шақыру,to invite; invitation,verb,spelling and meaning matched a dictionary,no
+A2.14,A2,Traditions and holidays,бата,blessing,,spelling and meaning matched a dictionary,no
+A2.14,A2,Traditions and holidays,шашу,scattering of sweets at celebrations; to scatter,,spelling matched; meaning unconfirmed,yes
+B1.1,B1,Connectors,сондықтан,therefore,,spelling matched; meaning unconfirmed,yes
+B1.1,B1,Connectors,өйткені,because,,spelling and meaning matched a dictionary,no
+B1.1,B1,Connectors,себебі,"because, the reason is",,spelling and meaning matched a dictionary,no
+B1.1,B1,Connectors,алайда,however,,spelling and meaning matched a dictionary,no
+B1.1,B1,Connectors,дегенмен,nevertheless,,spelling matched; meaning unconfirmed,yes
+B1.1,B1,Connectors,сонымен қатар,"in addition, along with this",,spelling matched; meaning unconfirmed,yes
+B1.1,B1,Connectors,мысалы,for example,,spelling matched; meaning unconfirmed,yes
+B1.1,B1,Connectors,яғни,that is,,spelling matched; meaning unconfirmed,yes
+B1.1,B1,Connectors,демек,"hence, so",,spelling and meaning matched a dictionary,no
+B1.1,B1,Connectors,егер,if,,spelling and meaning matched a dictionary,no
+B1.1,B1,Connectors,сияқты,"like, as",,spelling and meaning matched a dictionary,no
+B1.1,B1,Connectors,туралы,about,,spelling and meaning matched a dictionary,no
+B1.1,B1,Connectors,үшін,for; in order to,,spelling and meaning matched a dictionary,no
+B1.1,B1,Connectors,арқылы,"through, by means of",,spelling and meaning matched a dictionary,no
+B1.1,B1,Connectors,бойынша,according to; along,,spelling matched; meaning unconfirmed,yes
+B1.1,B1,Connectors,дейін,"until, up to",,spelling and meaning matched a dictionary,no
+B1.1,B1,Connectors,бері,since,,spelling and meaning matched a dictionary,no
+B1.1,B1,Connectors,қарамастан,despite,,spelling and meaning matched a dictionary,no
+B1.1,B1,Connectors,жөнінде,concerning,,spelling matched; meaning unconfirmed,yes
+B1.1,B1,Connectors,сайын,"every, each time",,spelling matched; meaning unconfirmed,yes
+B1.1,B1,Connectors,біріншіден,firstly,,spelling and meaning matched a dictionary,no
+B1.1,B1,Connectors,екіншіден,secondly,,spelling and meaning matched a dictionary,no
+B1.1,B1,Connectors,қысқасы,in short,,not found in dictionary,yes
+B1.1,B1,Connectors,қорытындылай келе,in conclusion,,not found in dictionary,yes
+B1.2,B1,Education,білім,"knowledge, education",,spelling and meaning matched a dictionary,no
+B1.2,B1,Education,білім алу,to get an education,verb,words matched; phrase unconfirmed,yes
+B1.2,B1,Education,оқуға түсу,to enter (a university),verb,not found in dictionary,yes
+B1.2,B1,Education,бітіру,"to finish, graduate",verb,spelling and meaning matched a dictionary,no
+B1.2,B1,Education,факультет,faculty,,spelling and meaning matched a dictionary,no
+B1.2,B1,Education,дәріс,lecture,,spelling and meaning matched a dictionary,no
+B1.2,B1,Education,оқытушы,"lecturer, instructor",,spelling matched; meaning unconfirmed,yes
+B1.2,B1,Education,зерттеу,to research; research,verb,spelling and meaning matched a dictionary,no
+B1.2,B1,Education,зерттеуші,researcher,,spelling and meaning matched a dictionary,no
+B1.2,B1,Education,ғалым,"scientist, scholar",,spelling and meaning matched a dictionary,no
+B1.2,B1,Education,шәкіртақы,scholarship,,not found in dictionary,yes
+B1.2,B1,Education,диплом,diploma,,spelling and meaning matched a dictionary,no
+B1.2,B1,Education,куәлік,"certificate, ID card",,spelling and meaning matched a dictionary,no
+B1.2,B1,Education,қабілет,ability,,spelling and meaning matched a dictionary,no
+B1.2,B1,Education,дағды,skill,,spelling and meaning matched a dictionary,no
+B1.2,B1,Education,дамыту,to develop (something),verb,spelling and meaning matched a dictionary,no
+B1.2,B1,Education,даму,to develop; development,verb,spelling and meaning matched a dictionary,no
+B1.2,B1,Education,жетілдіру,"to improve, perfect",verb,spelling matched; meaning unconfirmed,yes
+B1.2,B1,Education,тырысу,to try hard,verb,spelling and meaning matched a dictionary,no
+B1.2,B1,Education,анықтау,"to determine, find out",verb,spelling and meaning matched a dictionary,no
+B1.2,B1,Education,мағына,meaning,,spelling and meaning matched a dictionary,no
+B1.2,B1,Education,түсінік,"understanding, concept",,spelling and meaning matched a dictionary,no
+B1.2,B1,Education,пән,subject (school),,spelling matched; meaning unconfirmed,yes
+B1.2,B1,Education,тақырып,topic,,spelling and meaning matched a dictionary,no
+B1.3,B1,Feelings and relationships,сезім,feeling,,spelling and meaning matched a dictionary,no
+B1.3,B1,Feelings and relationships,махаббат,love (romantic),,spelling and meaning matched a dictionary,no
+B1.3,B1,Feelings and relationships,достық,friendship,,spelling and meaning matched a dictionary,no
+B1.3,B1,Feelings and relationships,сенім,"trust, confidence",,spelling and meaning matched a dictionary,no
+B1.3,B1,Feelings and relationships,құрмет,respect,,spelling and meaning matched a dictionary,no
+B1.3,B1,Feelings and relationships,құрметтеу,to respect,verb,spelling and meaning matched a dictionary,no
+B1.3,B1,Feelings and relationships,мақтану,"to be proud, boast",verb,spelling matched; meaning unconfirmed,yes
+B1.3,B1,Feelings and relationships,мақтау,to praise,verb,spelling matched; meaning unconfirmed,yes
+B1.3,B1,Feelings and relationships,өкіну,to regret,verb,spelling and meaning matched a dictionary,no
+B1.3,B1,Feelings and relationships,уайымдау,to worry,verb,spelling and meaning matched a dictionary,no
+B1.3,B1,Feelings and relationships,алаңдау,"to be concerned, anxious",verb,spelling matched; meaning unconfirmed,yes
+B1.3,B1,Feelings and relationships,қызғану,to be jealous,verb,spelling matched; meaning unconfirmed,yes
+B1.3,B1,Feelings and relationships,үміт,hope,,spelling and meaning matched a dictionary,no
+B1.3,B1,Feelings and relationships,үміттену,to hope,verb,spelling matched; meaning unconfirmed,yes
+B1.3,B1,Feelings and relationships,арман,"dream, aspiration",,spelling and meaning matched a dictionary,no
+B1.3,B1,Feelings and relationships,армандау,to dream (of),verb,spelling and meaning matched a dictionary,no
+B1.3,B1,Feelings and relationships,көңіл,"mood, heart",,spelling matched; meaning unconfirmed,yes
+B1.3,B1,Feelings and relationships,көңіл күй,mood,,words matched; phrase unconfirmed,yes
+B1.3,B1,Feelings and relationships,кешіру,to forgive,verb,spelling and meaning matched a dictionary,no
+B1.3,B1,Feelings and relationships,ұрысу,"to quarrel, scold",verb,spelling matched; meaning unconfirmed,yes
+B1.3,B1,Feelings and relationships,татуласу,"to make peace, reconcile",verb,spelling matched; meaning unconfirmed,yes
+B1.3,B1,Feelings and relationships,қолдау,to support; support,verb,spelling and meaning matched a dictionary,no
+B1.3,B1,Feelings and relationships,жалғыз,alone; only,,spelling and meaning matched a dictionary,no
+B1.3,B1,Feelings and relationships,жалығу,"to be bored, fed up",verb,spelling matched; meaning unconfirmed,yes
+B1.3,B1,Feelings and relationships,ұят,shame,,spelling and meaning matched a dictionary,no
+B1.3,B1,Feelings and relationships,қарым-қатынас,"relationship, communication",,spelling matched; meaning unconfirmed,yes
+B1.4,B1,Opinions and discussion,пікір,opinion,,spelling and meaning matched a dictionary,no
+B1.4,B1,Opinions and discussion,ойлау,to think,verb,spelling and meaning matched a dictionary,no
+B1.4,B1,Opinions and discussion,ой,thought,,spelling and meaning matched a dictionary,no
+B1.4,B1,Opinions and discussion,сену,"to believe, trust",verb,spelling and meaning matched a dictionary,no
+B1.4,B1,Opinions and discussion,келісу,to agree,verb,spelling and meaning matched a dictionary,no
+B1.4,B1,Opinions and discussion,келіспеу,to disagree,verb,spelling matched; meaning unconfirmed,yes
+B1.4,B1,Opinions and discussion,дәлелдеу,to prove,verb,spelling and meaning matched a dictionary,no
+B1.4,B1,Opinions and discussion,дәлел,"proof, argument",,spelling and meaning matched a dictionary,no
+B1.4,B1,Opinions and discussion,себеп,reason,,spelling and meaning matched a dictionary,no
+B1.4,B1,Opinions and discussion,салдар,consequence,,spelling and meaning matched a dictionary,no
+B1.4,B1,Opinions and discussion,нәтиже,result,,spelling and meaning matched a dictionary,no
+B1.4,B1,Opinions and discussion,мәселе,"problem, issue",,spelling and meaning matched a dictionary,no
+B1.4,B1,Opinions and discussion,шешім,"decision, solution",,spelling and meaning matched a dictionary,no
+B1.4,B1,Opinions and discussion,шешу,"to solve, decide; to untie",verb,spelling and meaning matched a dictionary,no
+B1.4,B1,Opinions and discussion,талқылау,to discuss; discussion,verb,spelling and meaning matched a dictionary,no
+B1.4,B1,Opinions and discussion,ұсыныс,"suggestion, proposal",,spelling matched; meaning unconfirmed,yes
+B1.4,B1,Opinions and discussion,ұсыну,"to offer, propose",verb,spelling and meaning matched a dictionary,no
+B1.4,B1,Opinions and discussion,салыстыру,to compare,verb,spelling and meaning matched a dictionary,no
+B1.4,B1,Opinions and discussion,айырмашылық,difference,,spelling and meaning matched a dictionary,no
+B1.4,B1,Opinions and discussion,артықшылық,advantage,,spelling and meaning matched a dictionary,no
+B1.4,B1,Opinions and discussion,кемшілік,"shortcoming, disadvantage",,spelling matched; meaning unconfirmed,yes
+B1.4,B1,Opinions and discussion,маңызды,important,,spelling and meaning matched a dictionary,no
+B1.4,B1,Opinions and discussion,қажет,necessary,,spelling matched; meaning unconfirmed,yes
+B1.4,B1,Opinions and discussion,мүмкін,possible; maybe,,spelling and meaning matched a dictionary,no
+B1.4,B1,Opinions and discussion,әрине,of course,,spelling and meaning matched a dictionary,no
+B1.4,B1,Opinions and discussion,менің пікірімше,in my opinion,,not found in dictionary,yes
+B1.4,B1,Opinions and discussion,бір жағынан,on the one hand,,not found in dictionary,yes
+B1.4,B1,Opinions and discussion,екінші жағынан,on the other hand,,not found in dictionary,yes
+B1.5,B1,Work and career,кәсіп,"trade, occupation",,spelling and meaning matched a dictionary,no
+B1.5,B1,Work and career,кәсіпкер,entrepreneur,,spelling matched; meaning unconfirmed,yes
+B1.5,B1,Work and career,тәжірибе,experience; practice,,spelling and meaning matched a dictionary,no
+B1.5,B1,Work and career,тәжірибелі,experienced,,spelling matched; meaning unconfirmed,yes
+B1.5,B1,Work and career,біліктілік,qualification,,spelling and meaning matched a dictionary,no
+B1.5,B1,Work and career,түйіндеме,"CV, résumé",,spelling matched; meaning unconfirmed,yes
+B1.5,B1,Work and career,сұхбат,interview,,spelling and meaning matched a dictionary,no
+B1.5,B1,Work and career,өтініш,"application, request",,spelling and meaning matched a dictionary,no
+B1.5,B1,Work and career,келісімшарт,contract,,spelling and meaning matched a dictionary,no
+B1.5,B1,Work and career,жұмыссыз,unemployed,,spelling matched; meaning unconfirmed,yes
+B1.5,B1,Work and career,жұмыссыздық,unemployment,,spelling and meaning matched a dictionary,no
+B1.5,B1,Work and career,жұмысқа орналасу,to get a job,verb,words matched; phrase unconfirmed,yes
+B1.5,B1,Work and career,жұмыстан шығу,to quit a job,verb,words matched; phrase unconfirmed,yes
+B1.5,B1,Work and career,жұмыс беруші,employer,,spelling and meaning matched a dictionary,no
+B1.5,B1,Work and career,басқару,"to manage, govern",verb,spelling and meaning matched a dictionary,no
+B1.5,B1,Work and career,жетекші,"leader, supervisor",,spelling and meaning matched a dictionary,no
+B1.5,B1,Work and career,мақсат,goal,,spelling and meaning matched a dictionary,no
+B1.5,B1,Work and career,мақсатқа жету,to reach a goal,verb,spelling matched; meaning unconfirmed,yes
+B1.5,B1,Work and career,табыс,income; success,,spelling and meaning matched a dictionary,no
+B1.5,B1,Work and career,жетістік,achievement,,spelling and meaning matched a dictionary,no
+B1.5,B1,Work and career,жауапты,responsible,,spelling and meaning matched a dictionary,no
+B1.5,B1,Work and career,жауапкершілік,responsibility,,spelling and meaning matched a dictionary,no
+B1.5,B1,Work and career,міндет,"duty, task",,spelling and meaning matched a dictionary,no
+B1.5,B1,Work and career,жоба,project,,spelling and meaning matched a dictionary,no
+B1.5,B1,Work and career,мерзім,"deadline, term",,spelling matched; meaning unconfirmed,yes
+B1.5,B1,Work and career,іскер,"businesslike, capable",,spelling matched; meaning unconfirmed,yes
+B1.5,B1,Work and career,зейнетақы,pension,,spelling and meaning matched a dictionary,no
+B1.5,B1,Work and career,ынтымақтастық,cooperation,,spelling and meaning matched a dictionary,no
+B1.6,B1,Useful light-verb and auxiliary combinations,жәрдем беру,"to help, give aid",verb,spelling matched; meaning unconfirmed,yes
+B1.6,B1,Useful light-verb and auxiliary combinations,қызмет ету,to serve,verb,spelling and meaning matched a dictionary,no
+B1.6,B1,Useful light-verb and auxiliary combinations,қабылдау,"to accept, receive",verb,spelling and meaning matched a dictionary,no
+B1.6,B1,Useful light-verb and auxiliary combinations,назар аудару,to pay attention; to draw attention,verb,spelling matched; meaning unconfirmed,yes
+B1.6,B1,Useful light-verb and auxiliary combinations,көңіл бөлу,"to pay attention, care",verb,words matched; phrase unconfirmed,yes
+B1.6,B1,Useful light-verb and auxiliary combinations,кеңес беру,to advise,verb,spelling matched; meaning unconfirmed,yes
+B1.6,B1,Useful light-verb and auxiliary combinations,қатысу,to participate,verb,spelling and meaning matched a dictionary,no
+B1.6,B1,Useful light-verb and auxiliary combinations,әсер ету,to influence,verb,spelling matched; meaning unconfirmed,yes
+B1.6,B1,Useful light-verb and auxiliary combinations,талап ету,to demand,verb,spelling matched; meaning unconfirmed,yes
+B1.6,B1,Useful light-verb and auxiliary combinations,рақмет айту,to thank,verb,words matched; phrase unconfirmed,yes
+B1.6,B1,Useful light-verb and auxiliary combinations,уәде беру,to promise,verb,spelling matched; meaning unconfirmed,yes
+B1.6,B1,Useful light-verb and auxiliary combinations,шешім қабылдау,to make a decision,verb,words matched; phrase unconfirmed,yes
+B1.6,B1,Useful light-verb and auxiliary combinations,пайда болу,"to appear, arise",verb,spelling and meaning matched a dictionary,no
+B1.6,B1,Useful light-verb and auxiliary combinations,жүзеге асыру,to implement,verb,spelling matched; meaning unconfirmed,yes
+B1.6,B1,Useful light-verb and auxiliary combinations,қол жеткізу,to achieve,verb,words matched; phrase unconfirmed,yes
+B1.6,B1,Useful light-verb and auxiliary combinations,бас тарту,to refuse,verb,spelling and meaning matched a dictionary,no
+B1.6,B1,Useful light-verb and auxiliary combinations,қарсы болу,to be against,verb,spelling matched; meaning unconfirmed,yes
+B1.6,B1,Useful light-verb and auxiliary combinations,дайын болу,to be ready,verb,words matched; phrase unconfirmed,yes
+B1.6,B1,Useful light-verb and auxiliary combinations,айтып беру,to tell (for someone),verb,spelling matched; meaning unconfirmed,yes
+B1.6,B1,Useful light-verb and auxiliary combinations,жазып алу,to write down,verb,words matched; phrase unconfirmed,yes
+B1.6,B1,Useful light-verb and auxiliary combinations,ұмытып қалу,to forget (accidentally),verb,words matched; phrase unconfirmed,yes
+B1.6,B1,Useful light-verb and auxiliary combinations,алып келу,to bring,verb,spelling matched; meaning unconfirmed,yes
+B1.6,B1,Useful light-verb and auxiliary combinations,алып бару,to take (to a place),verb,spelling matched; meaning unconfirmed,yes
+B1.6,B1,Useful light-verb and auxiliary combinations,оқып шығу,to read through,verb,words matched; phrase unconfirmed,yes
+B1.6,B1,Useful light-verb and auxiliary combinations,күте тұру,to wait a moment,verb,words matched; phrase unconfirmed,yes
+B1.6,B1,Useful light-verb and auxiliary combinations,көмектесіп жіберу,to help out (casual request),verb,not found in dictionary,yes
+B1.6,B1,Useful light-verb and auxiliary combinations,істей алу,to be able to do,verb,spelling matched; meaning unconfirmed,yes
+B1.6,B1,Useful light-verb and auxiliary combinations,істей беру,to go on doing,verb,words matched; phrase unconfirmed,yes
+B1.7,B1,Health and lifestyle,салауатты өмір салты,healthy lifestyle,,not found in dictionary,yes
+B1.7,B1,Health and lifestyle,тамақтану,"to eat, have meals; nutrition",verb,spelling matched; meaning unconfirmed,yes
+B1.7,B1,Health and lifestyle,дұрыс тамақтану,healthy eating,,words matched; phrase unconfirmed,yes
+B1.7,B1,Health and lifestyle,семіру,to gain weight,verb,spelling matched; meaning unconfirmed,yes
+B1.7,B1,Health and lifestyle,арықтау,to lose weight,verb,spelling matched; meaning unconfirmed,yes
+B1.7,B1,Health and lifestyle,темекі шегу,to smoke,verb,words matched; phrase unconfirmed,yes
+B1.7,B1,Health and lifestyle,ішімдік,alcoholic drink,,spelling matched; meaning unconfirmed,yes
+B1.7,B1,Health and lifestyle,тастау,to throw; to give up,verb,spelling matched; meaning unconfirmed,yes
+B1.7,B1,Health and lifestyle,ұйқы,sleep,,spelling and meaning matched a dictionary,no
+B1.7,B1,Health and lifestyle,күйзеліс,stress,,spelling matched; meaning unconfirmed,yes
+B1.7,B1,Health and lifestyle,дәрумен,vitamin,,spelling and meaning matched a dictionary,no
+B1.7,B1,Health and lifestyle,ем,treatment,,spelling and meaning matched a dictionary,no
+B1.7,B1,Health and lifestyle,ота,surgical operation,,spelling matched; meaning unconfirmed,yes
+B1.7,B1,Health and lifestyle,жарақат,injury,,spelling matched; meaning unconfirmed,yes
+B1.7,B1,Health and lifestyle,сынық,fracture,,spelling and meaning matched a dictionary,no
+B1.7,B1,Health and lifestyle,қан қысымы,blood pressure,,words matched; phrase unconfirmed,yes
+B1.7,B1,Health and lifestyle,тексерілу,to be examined,verb,spelling matched; meaning unconfirmed,yes
+B1.7,B1,Health and lifestyle,алдын алу,to prevent; prevention,verb,spelling matched; meaning unconfirmed,yes
+B1.7,B1,Health and lifestyle,жұқпалы,infectious,,spelling matched; meaning unconfirmed,yes
+B1.7,B1,Health and lifestyle,екпе,vaccination,,spelling and meaning matched a dictionary,no
+B1.7,B1,Health and lifestyle,мүгедек,disabled person (official term now: мүгедектігі бар адам),,spelling matched; meaning unconfirmed,yes
+B1.7,B1,Health and lifestyle,сергек,"alert, vigorous",,spelling matched; meaning unconfirmed,yes
+B1.7,B1,Health and lifestyle,шынығу,"to train, toughen up",verb,spelling matched; meaning unconfirmed,yes
+B1.7,B1,Health and lifestyle,әл-ауқат,well-being,,spelling matched; meaning unconfirmed,yes
+B1.8,B1,Environment,қоршаған орта,environment,,not found in dictionary,yes
+B1.8,B1,Environment,табиғат,nature,,spelling and meaning matched a dictionary,no
+B1.8,B1,Environment,ластану,to become polluted; pollution,verb,spelling and meaning matched a dictionary,no
+B1.8,B1,Environment,ластау,to pollute,verb,spelling and meaning matched a dictionary,no
+B1.8,B1,Environment,қоқыс,"rubbish, litter",,spelling and meaning matched a dictionary,no
+B1.8,B1,Environment,қорғау,to protect; protection,verb,spelling and meaning matched a dictionary,no
+B1.8,B1,Environment,сақтау,"to keep, preserve",verb,spelling and meaning matched a dictionary,no
+B1.8,B1,Environment,экология,ecology,,spelling and meaning matched a dictionary,no
+B1.8,B1,Environment,ауа,air,,spelling and meaning matched a dictionary,no
+B1.8,B1,Environment,климат,climate,,spelling and meaning matched a dictionary,no
+B1.8,B1,Environment,жылыну,to warm up; warming,verb,spelling matched; meaning unconfirmed,yes
+B1.8,B1,Environment,құрғақшылық,drought,,spelling matched; meaning unconfirmed,yes
+B1.8,B1,Environment,су тасқыны,flood,,not found in dictionary,yes
+B1.8,B1,Environment,жер сілкінісі,earthquake,,spelling matched; meaning unconfirmed,yes
+B1.8,B1,Environment,өрт,fire (blaze),,spelling and meaning matched a dictionary,no
+B1.8,B1,Environment,апат,"disaster, accident",,spelling matched; meaning unconfirmed,yes
+B1.8,B1,Environment,зиян,harm,,spelling matched; meaning unconfirmed,yes
+B1.8,B1,Environment,зиянды,harmful,,spelling and meaning matched a dictionary,no
+B1.8,B1,Environment,пайда,"benefit, profit",,spelling and meaning matched a dictionary,no
+B1.8,B1,Environment,пайдалы,useful,,spelling and meaning matched a dictionary,no
+B1.8,B1,Environment,өсімдік,plant,,spelling and meaning matched a dictionary,no
+B1.8,B1,Environment,қорық,nature reserve,,spelling matched; meaning unconfirmed,yes
+B1.8,B1,Environment,қызыл кітап,Red Book (endangered species list),,words matched; phrase unconfirmed,yes
+B1.8,B1,Environment,энергия,energy,,spelling and meaning matched a dictionary,no
+B1.8,B1,Environment,мұнай,"oil, petroleum",,spelling and meaning matched a dictionary,no
+B1.8,B1,Environment,көмір,coal,,spelling and meaning matched a dictionary,no
+B1.8,B1,Environment,үнемдеу,"to save, economise",verb,spelling matched; meaning unconfirmed,yes
+B1.8,B1,Environment,қайта өңдеу,"to recycle, reprocess",verb,spelling matched; meaning unconfirmed,yes
+B1.9,B1,Media and technology,бұқаралық ақпарат құралдары,mass media,,not found in dictionary,yes
+B1.9,B1,Media and technology,ақпарат,information,,spelling and meaning matched a dictionary,no
+B1.9,B1,Media and technology,жаңалық,news; novelty,,spelling and meaning matched a dictionary,no
+B1.9,B1,Media and technology,газет,newspaper,,spelling and meaning matched a dictionary,no
+B1.9,B1,Media and technology,мақала,article,,spelling and meaning matched a dictionary,no
+B1.9,B1,Media and technology,тілші,"reporter, correspondent",,spelling and meaning matched a dictionary,no
+B1.9,B1,Media and technology,хабар,"news, broadcast",,spelling matched; meaning unconfirmed,yes
+B1.9,B1,Media and technology,жарнама,advertisement,,spelling and meaning matched a dictionary,no
+B1.9,B1,Media and technology,әлеуметтік желі,social network,,words matched; phrase unconfirmed,yes
+B1.9,B1,Media and technology,ғаламтор,internet (also интернет),,spelling and meaning matched a dictionary,no
+B1.9,B1,Media and technology,сайт,website,,spelling matched; meaning unconfirmed,yes
+B1.9,B1,Media and technology,құпиясөз,password,,spelling matched; meaning unconfirmed,yes
+B1.9,B1,Media and technology,жүктеу,"to download, upload",verb,spelling and meaning matched a dictionary,no
+B1.9,B1,Media and technology,жіберу,to send,verb,spelling and meaning matched a dictionary,no
+B1.9,B1,Media and technology,қолданба,app,,not found in dictionary,yes
+B1.9,B1,Media and technology,қолдану,"to use, apply",verb,spelling and meaning matched a dictionary,no
+B1.9,B1,Media and technology,пайдалану,"to use, make use of",verb,spelling matched; meaning unconfirmed,yes
+B1.9,B1,Media and technology,пайдаланушы,user,,spelling and meaning matched a dictionary,no
+B1.9,B1,Media and technology,бағдарлама,"programme, program",,spelling and meaning matched a dictionary,no
+B1.9,B1,Media and technology,жазба,"note, record",,spelling matched; meaning unconfirmed,yes
+B1.9,B1,Media and technology,пернетақта,keyboard,,spelling and meaning matched a dictionary,no
+B1.9,B1,Media and technology,экран,screen,,spelling and meaning matched a dictionary,no
+B1.9,B1,Media and technology,жасанды интеллект,artificial intelligence,,not found in dictionary,yes
+B1.9,B1,Media and technology,өнертабыс,invention,,spelling and meaning matched a dictionary,no
+B1.9,B1,Media and technology,құрылғы,device,,spelling matched; meaning unconfirmed,yes
+B1.9,B1,Media and technology,көрермен,"viewer, spectator",,spelling matched; meaning unconfirmed,yes
+B1.9,B1,Media and technology,тарату,"to distribute, spread",verb,spelling and meaning matched a dictionary,no
+B1.10,B1,Culture and arts,мәдениет,culture,,spelling and meaning matched a dictionary,no
+B1.10,B1,Culture and arts,өнер,art,,spelling and meaning matched a dictionary,no
+B1.10,B1,Culture and arts,әдебиет,literature,,spelling and meaning matched a dictionary,no
+B1.10,B1,Culture and arts,жазушы,writer,,spelling and meaning matched a dictionary,no
+B1.10,B1,Culture and arts,ақын,poet,,spelling and meaning matched a dictionary,no
+B1.10,B1,Culture and arts,өлең,poem,,spelling matched; meaning unconfirmed,yes
+B1.10,B1,Culture and arts,әңгіме,story; conversation,,spelling and meaning matched a dictionary,no
+B1.10,B1,Culture and arts,ертегі,fairy tale,,spelling and meaning matched a dictionary,no
+B1.10,B1,Culture and arts,аңыз,legend,,spelling and meaning matched a dictionary,no
+B1.10,B1,Culture and arts,мақал-мәтел,proverbs and sayings,,words matched; phrase unconfirmed,yes
+B1.10,B1,Culture and arts,суретші,"artist, painter",,spelling and meaning matched a dictionary,no
+B1.10,B1,Culture and arts,әнші,singer,,spelling and meaning matched a dictionary,no
+B1.10,B1,Culture and arts,күй,instrumental piece (dombra tune); state,,spelling matched; meaning unconfirmed,yes
+B1.10,B1,Culture and arts,күйші,performer of küy,,spelling matched; meaning unconfirmed,yes
+B1.10,B1,Culture and arts,қолөнер,handicraft,,spelling matched; meaning unconfirmed,yes
+B1.10,B1,Culture and arts,зергер,jeweller,,spelling matched; meaning unconfirmed,yes
+B1.10,B1,Culture and arts,көрме,exhibition,,spelling and meaning matched a dictionary,no
+B1.10,B1,Culture and arts,спектакль,"play, performance",,spelling and meaning matched a dictionary,no
+B1.10,B1,Culture and arts,сахна,stage,,spelling matched; meaning unconfirmed,yes
+B1.10,B1,Culture and arts,кейіпкер,"character, hero",,spelling and meaning matched a dictionary,no
+B1.10,B1,Culture and arts,әсер,"impression, influence",,spelling and meaning matched a dictionary,no
+B1.10,B1,Culture and arts,әсерлі,impressive,,spelling and meaning matched a dictionary,no
+B1.10,B1,Culture and arts,мұра,heritage,,spelling and meaning matched a dictionary,no
+B1.10,B1,Culture and arts,ескерткіш,monument,,spelling and meaning matched a dictionary,no
+B1.10,B1,Culture and arts,ою-өрнек,"ornament, pattern",,spelling matched; meaning unconfirmed,yes
+B1.10,B1,Culture and arts,айтыс,aitys (improvised poetic contest),,spelling and meaning matched a dictionary,no
+B1.11,B1,Traditions and values,салт-дәстүр,customs and traditions,,words matched; phrase unconfirmed,yes
+B1.11,B1,Traditions and values,әдет-ғұрып,customs,,spelling matched; meaning unconfirmed,yes
+B1.11,B1,Traditions and values,қонақжайлық,hospitality,,spelling matched; meaning unconfirmed,yes
+B1.11,B1,Traditions and values,қонақжай,hospitable,,spelling and meaning matched a dictionary,no
+B1.11,B1,Traditions and values,құдалық,matchmaking ceremony,,spelling matched; meaning unconfirmed,yes
+B1.11,B1,Traditions and values,құда,father of a child's spouse; matchmaker,,spelling matched; meaning unconfirmed,yes
+B1.11,B1,Traditions and values,үйлену тойы,wedding,,spelling and meaning matched a dictionary,no
+B1.11,B1,Traditions and values,қалыңдық,"bride, fiancée",,spelling and meaning matched a dictionary,no
+B1.11,B1,Traditions and values,беташар,unveiling of the bride,,not found in dictionary,yes
+B1.11,B1,Traditions and values,бесік,cradle,,spelling and meaning matched a dictionary,no
+B1.11,B1,Traditions and values,тұсаукесер,ceremony of cutting a toddler's cord; launch,,not found in dictionary,yes
+B1.11,B1,Traditions and values,шаңырақ,top ring of a yurt; home,,spelling matched; meaning unconfirmed,yes
+B1.11,B1,Traditions and values,көшпенді,nomad,,spelling and meaning matched a dictionary,no
+B1.11,B1,Traditions and values,ата-баба,ancestors,,spelling matched; meaning unconfirmed,yes
+B1.11,B1,Traditions and values,ру,clan,,spelling and meaning matched a dictionary,no
+B1.11,B1,Traditions and values,жеті ата,seven generations of ancestors,,words matched; phrase unconfirmed,yes
+B1.11,B1,Traditions and values,сүйінші,reward for good news,,not found in dictionary,yes
+B1.11,B1,Traditions and values,көрімдік,gift on first seeing a baby or bride,,spelling matched; meaning unconfirmed,yes
+B1.11,B1,Traditions and values,ораза,fasting (Ramadan),,spelling matched; meaning unconfirmed,yes
+B1.11,B1,Traditions and values,құрбан айт,Eid al-Adha,,words matched; phrase unconfirmed,yes
+B1.11,B1,Traditions and values,намаз,Muslim prayer,,spelling and meaning matched a dictionary,no
+B1.11,B1,Traditions and values,дін,religion,,spelling and meaning matched a dictionary,no
+B1.11,B1,Traditions and values,қасиетті,sacred,,spelling matched; meaning unconfirmed,yes
+B1.11,B1,Traditions and values,ырым,"superstition, custom",,spelling and meaning matched a dictionary,no
+B1.11,B1,Traditions and values,тәрбие,upbringing,,spelling and meaning matched a dictionary,no
+B1.11,B1,Traditions and values,тәрбиелеу,to bring up,verb,spelling matched; meaning unconfirmed,yes
+B1.12,B1,"Economy, money and services",экономика,economy,,spelling and meaning matched a dictionary,no
+B1.12,B1,"Economy, money and services",бюджет,budget,,spelling and meaning matched a dictionary,no
+B1.12,B1,"Economy, money and services",несие,"credit, loan",,spelling and meaning matched a dictionary,no
+B1.12,B1,"Economy, money and services",қарыз,debt,,spelling and meaning matched a dictionary,no
+B1.12,B1,"Economy, money and services",салық,tax,,spelling and meaning matched a dictionary,no
+B1.12,B1,"Economy, money and services",шығын,"expense, loss",,spelling and meaning matched a dictionary,no
+B1.12,B1,"Economy, money and services",кіріс,income,,spelling matched; meaning unconfirmed,yes
+B1.12,B1,"Economy, money and services",үнемді,economical,,spelling and meaning matched a dictionary,no
+B1.12,B1,"Economy, money and services",өндіріс,production,,spelling and meaning matched a dictionary,no
+B1.12,B1,"Economy, money and services",өнім,product,,spelling and meaning matched a dictionary,no
+B1.12,B1,"Economy, money and services",сапа,quality,,spelling and meaning matched a dictionary,no
+B1.12,B1,"Economy, money and services",сапалы,of good quality,,spelling and meaning matched a dictionary,no
+B1.12,B1,"Economy, money and services",тұтынушы,consumer,,spelling and meaning matched a dictionary,no
+B1.12,B1,"Economy, money and services",нарық,market (economic),,spelling and meaning matched a dictionary,no
+B1.12,B1,"Economy, money and services",бәсеке,competition,,spelling matched; meaning unconfirmed,yes
+B1.12,B1,"Economy, money and services",ауыл шаруашылығы,agriculture,,not found in dictionary,yes
+B1.12,B1,"Economy, money and services",зауыт,"factory, plant",,spelling and meaning matched a dictionary,no
+B1.12,B1,"Economy, money and services",тауар,goods,,spelling matched; meaning unconfirmed,yes
+B1.12,B1,"Economy, money and services",жеткізу,to deliver; delivery,verb,spelling and meaning matched a dictionary,no
+B1.12,B1,"Economy, money and services",шағымдану,to complain,verb,spelling and meaning matched a dictionary,no
+B1.12,B1,"Economy, money and services",кепілдік,guarantee,,spelling and meaning matched a dictionary,no
+B1.12,B1,"Economy, money and services",ақы,"payment, fee",,spelling matched; meaning unconfirmed,yes
+B1.12,B1,"Economy, money and services",тегін,free of charge,,spelling matched; meaning unconfirmed,yes
+B1.12,B1,"Economy, money and services",байлық,wealth,,spelling and meaning matched a dictionary,no
+B1.12,B1,"Economy, money and services",кедей,poor,,spelling matched; meaning unconfirmed,yes
+B1.13,B1,Society and state,қоғам,society,,spelling and meaning matched a dictionary,no
+B1.13,B1,Society and state,мемлекет,state,,spelling and meaning matched a dictionary,no
+B1.13,B1,Society and state,мемлекеттік тіл,state language,,words matched; phrase unconfirmed,yes
+B1.13,B1,Society and state,үкімет,government,,spelling and meaning matched a dictionary,no
+B1.13,B1,Society and state,заң,law,,spelling and meaning matched a dictionary,no
+B1.13,B1,Society and state,құқық,right; law,,spelling and meaning matched a dictionary,no
+B1.13,B1,Society and state,азамат,citizen,,spelling and meaning matched a dictionary,no
+B1.13,B1,Society and state,азаматтық,citizenship; civil,,spelling and meaning matched a dictionary,no
+B1.13,B1,Society and state,халық,"people, nation",,spelling and meaning matched a dictionary,no
+B1.13,B1,Society and state,тұрғын,resident,,spelling and meaning matched a dictionary,no
+B1.13,B1,Society and state,тәуелсіздік,independence,,spelling and meaning matched a dictionary,no
+B1.13,B1,Society and state,сайлау,to elect; election,verb,spelling and meaning matched a dictionary,no
+B1.13,B1,Society and state,астана,capital,,spelling and meaning matched a dictionary,no
+B1.13,B1,Society and state,аймақ,region,,spelling and meaning matched a dictionary,no
+B1.13,B1,Society and state,облыс,"oblast, province",,spelling matched; meaning unconfirmed,yes
+B1.13,B1,Society and state,әкім,"akim (governor, mayor)",,spelling and meaning matched a dictionary,no
+B1.13,B1,Society and state,мекеме,institution,,spelling and meaning matched a dictionary,no
+B1.13,B1,Society and state,ұйым,organisation,,spelling and meaning matched a dictionary,no
+B1.13,B1,Society and state,бейбітшілік,peace,,spelling and meaning matched a dictionary,no
+B1.13,B1,Society and state,соғыс,war,,spelling and meaning matched a dictionary,no
+B1.13,B1,Society and state,тең,equal,,spelling matched; meaning unconfirmed,yes
+B1.13,B1,Society and state,еркіндік,freedom,,spelling and meaning matched a dictionary,no
+B1.13,B1,Society and state,әлем,world,,spelling and meaning matched a dictionary,no
+B1.13,B1,Society and state,халықаралық,international,,spelling and meaning matched a dictionary,no
+B1.13,B1,Society and state,рұқсат,permission,,spelling and meaning matched a dictionary,no
+B1.13,B1,Society and state,тыйым салу,to ban,verb,spelling and meaning matched a dictionary,no
+B1.13,B1,Society and state,ереже,rule,,spelling and meaning matched a dictionary,no
+B1.13,B1,Society and state,сақтандыру,to insure; insurance,verb,spelling and meaning matched a dictionary,no
